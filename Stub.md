@@ -5,7 +5,7 @@
 <br/> &nbsp; &nbsp; Try catch block to catch exceptions.
 * Test covered in this class are as followed:
 <br/> &nbsp; &nbsp; Methods: 
-<br/> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; getAccount - Tests to see when a button is pressed in a lightning page, a record  &nbsp; &nbsp; is updated or created in the database.
+<br/> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; getAccount - Use SOQL to return a list of accounts with name and id if the user has access to the account object.
 Don't touch our stuff!
 Ying Frank
 
