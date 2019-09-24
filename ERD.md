@@ -18,9 +18,11 @@ Project:
 * Name
 * Details
 * Use Cases
+* Start Date
 
 Training (Batch):
 * Batch Number
+* Start Date
 
 Trainer:
 * Name
