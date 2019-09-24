@@ -1,1 +1,3 @@
-Welcome to the ProjectForce wiki!
+DO NOT TOUCH HOME, MAKE YOUR OWN WIKI
+
+BY: JOE
