@@ -1,10 +1,10 @@
 TestDataFactory Class <br/>
-Method -- createTestData
-+ Creates the following object records (specify the number of desired records with (numOfRecords).
-    + Trainer
-    + Track
-    + Location
-    + Room
-    + TrainerTrack
-    + Projects
-    + Training
+Method -- createTestData()
++ Creates the following object records (specify the number of desired records with (numOfRecords) variable.
+    + Trainer__c
+    + Track__c
+    + Location__c
+    + Room__c
+    + TrainerTrack__c
+    + Projects__c
+    + Training__c
