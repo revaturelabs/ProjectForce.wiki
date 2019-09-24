@@ -1,5 +1,5 @@
 **9/24/19**
-* Purpose: 
+Purpose: 
  * Server side apex controllers
 <br/> &nbsp; &nbsp; Includes record level and object level security
 <br/> &nbsp; &nbsp; Try catch block to catch exceptions.
