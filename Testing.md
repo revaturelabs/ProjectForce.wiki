@@ -1,4 +1,4 @@
 **9/24/19**
 * Purpose: Quality Assurance, Methods actually works correctly
 * Test covered in this class are as followed:
-<br/> &nbsp; Method: testingMethod - Tests to see when a button is pressed in a lightning page, a record is <br/> &nbsp;updated or created in the database.
+<br/> &nbsp; Method: testingMethod - Tests to see when a button is pressed in a lightning page, a record is <br/> &nbsp; updated or created in the database.
