@@ -1,1 +1,0 @@
-Documentation for implementing JSGnatt chart
