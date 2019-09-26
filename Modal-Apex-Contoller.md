@@ -4,7 +4,9 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## Updates:<br/>
 9/25/19
-+ text
++ added "getProject(String trackName, Date startDateName)" method to return a list of projects based on track and start date selected
++ added "getRoom(String locationName, Date startDateName)" method to return a list of rooms based on location and start date selected
++ updated "getTrainer(String locationName, String trackName, Date startDateName)" method to return a list of trainers based on location, track, and start date selected
 
 9/25/19
 + added "getLocation()" method to return a List of Locations 
@@ -16,27 +18,27 @@ Provide necessary methods for filtering and returning queried results as a sObje
 ## API References:<br/>
 name: getLocation()<br/>
 signiture: none<br/>
-return: list of Location sObjects<br/>
+return: list of Location__c sObjects<br/>
 <br/>
 
 name: getTrack()<br/>
 signiture: none<br/>
-return: list of Track sObjects<br/>
+return: list of Track__c sObjects<br/>
 <br/>
 
 name: getTrainer()<br/>
 signiture: String locationName, String trackName, Date startDateName<br/>
-return: list of Trainer sObjects<br/>
+return: list of Trainer__c sObjects<br/>
 <br/>
 
 name: getProject()<br/>
 signiture: String trackName, Date startDateName<br/>
-return: list of Project sObjects<br/>
+return: list of Project__c sObjects<br/>
 <br/>
 
 name: getRoom()<br/>
 signiture: String locationName, Date startDateName<br/>
-return: list of Room sObjects<br/>
+return: list of Room__c sObjects<br/>
 <br/>
 
 
