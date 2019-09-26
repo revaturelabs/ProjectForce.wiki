@@ -8,8 +8,18 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 
 
-API References:
+## API References:<br/>
 name: getLocation()<br/>
-signiture: none
-return: list of Location sObjects
+signiture: none<br/>
+return: list of Location sObjects<br/>
+<br/><br/><br/>
 
+name: getTrainer()<br/>
+signiture: String locationName<br/>
+return: list of Trainer sObjects<br/>
+<br/><br/><br/>
+
+
+name: getTrack()<br/>
+signiture: none<br/>
+return: list of Track sObjects<br/>
