@@ -1,4 +1,5 @@
-*= Harvey Speaking <br>
+**DSUWk1:9/25/19**<br><br>
+*= Harvey Speaking <br><br>
 Start of the Day: <br>
 **Auroiah**
 * Has the org set up to pull data from the chart
