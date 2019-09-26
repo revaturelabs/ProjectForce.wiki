@@ -9,8 +9,6 @@ Run "createTestData()" to generate records on Trainer__c,Track__c, Location__c, 
 + Modified Room records to randomly select a location for a master-detail relationship
 
 
-
-
 9/24/19
 + Creates the following object records (specify the number of desired records with (numOfRecords) variable.
     + Trainer__c
