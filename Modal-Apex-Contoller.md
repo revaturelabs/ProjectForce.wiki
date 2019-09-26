@@ -5,3 +5,11 @@ Provide necessary methods for filtering and returning queried results as a sObje
 + added "getLocation()" method to return a List of Locations 
 + added "getTrainer(String locationName)" method to return a list of trainers based on location selected
 + added "getTrack()" method to return a list of Tracks
+
+
+
+API References:
+name: getLocation()<br/>
+signiture: none
+return: list of Location sObjects
+
