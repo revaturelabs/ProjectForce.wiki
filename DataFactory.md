@@ -1,5 +1,5 @@
-# TestDataFactory Class <br/>
-<br/>
+# TestDataFactory Class <br/><br/>
+
 ## Description <br/>
 Run "createTestData()" to generate records on Trainer__c,Track__c, Location__c, Room__c, TrainerTrack__c, Projects__c and Training__c objects.  Number of records can be specified in the apex file by modifying the numOfRecords variable.  Locations need to inputed into the location section.
 <br/><br/>
