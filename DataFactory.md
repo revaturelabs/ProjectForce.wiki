@@ -1,13 +1,13 @@
 # TestDataFactory Class <br/><br/>
 
 ## Description <br/>
-Run "createTestData()" to generate records on Trainer__c,Track__c, Location__c, Room__c, TrainerTrack__c, Projects__c and Training__c objects.  Number of records can be specified in the apex file by modifying the numOfRecords variable.  Locations need to inputed into the location section.
+Run "createTestData()" mothod to generate records on Trainer__c,Track__c, Location__c, Room__c, TrainerTrack__c, Projects__c and Training__c objects.  Number of records can be specified in the apex file by modifying the numOfRecords variable.  Locations can to inputed into the location section.
 <br/><br/>
 ## Updates <br/>
 9/25/19<br/>
 + Modified location records-it should only generate records based on locations put in
 + Modified Room records to randomly select a location for a master-detail relationship
-
+<br/><br/>
 
 9/24/19
 + Creates the following object records (specify the number of desired records with (numOfRecords) variable.
@@ -18,3 +18,8 @@ Run "createTestData()" to generate records on Trainer__c,Track__c, Location__c, 
     + TrainerTrack__c
     + Projects__c
     + Training__c
+<br/><br/>
+## References <br/>
+createTestData() <br/>
+signature: none <br/>
+return: null <br/>
