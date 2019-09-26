@@ -17,25 +17,26 @@ Provide necessary methods for filtering and returning queried results as a sObje
 name: getLocation()<br/>
 signiture: none<br/>
 return: list of Location sObjects<br/>
-<br/><br/><br/>
+<br/>
 
 name: getTrack()<br/>
 signiture: none<br/>
 return: list of Track sObjects<br/>
+<br/>
 
 name: getTrainer()<br/>
 signiture: String locationName, String trackName, Date startDateName<br/>
 return: list of Trainer sObjects<br/>
-<br/><br/><br/>
+<br/>
 
 name: getProject()<br/>
 signiture: String trackName, Date startDateName<br/>
 return: list of Project sObjects<br/>
-<br/><br/><br/>
+<br/>
 
 name: getRoom()<br/>
 signiture: String locationName, Date startDateName<br/>
 return: list of Room sObjects<br/>
-<br/><br/><br/>
+<br/>
 
 
