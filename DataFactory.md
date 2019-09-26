@@ -6,7 +6,10 @@ Run "createTestData()" mothod to generate records on Trainer__c,Track__c, Locati
 ## Updates <br/>
 
 9/26/19<br/>
-
++ Added Start Date field to Project__c and Training__c records
++ Training__c start date will be 0-30 days from today
++ Project__c start date will be 30-60 days from today
+<br/>
 
 9/25/19<br/>
 + Modified location records-it should only generate records based on locations put in
