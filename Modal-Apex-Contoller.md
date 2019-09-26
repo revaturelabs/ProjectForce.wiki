@@ -33,10 +33,12 @@ return: list of Trainer__c sObjects<br/>
 
 name: getProject()<br/>
 signiture: String trackName, Date startDateName<br/>
+return: list of Project__c sObjects<br/>
 <br/>
 
 name: getRoom()<br/>
 signiture: String locationName, Date startDateName<br/>
+return: list of Room__c sObjects<br/>
 <br/>
 
 
