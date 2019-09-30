@@ -49,6 +49,6 @@ return: list of Room__c sObjects<br/>
 <br/>
 
 name: save()<br/>
-signiture: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, string newTrackName, date newStartDate<br/>
+signiture: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, string newTrackName, &nbsp&nbsp&nbsp&nbspdate newStartDate<br/>
 return: null<br/>
 <br/>
