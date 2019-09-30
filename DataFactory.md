@@ -36,5 +36,9 @@ Run "deleteTestData()" method to remove generated records.
 <br/><br/>
 ## References <br/>
 name: createTestData() <br/>
+signature: integer numOfRecords <br/>
+return: null <br/>
+
+name:deleteTestData() <br/>
 signature: none <br/>
 return: null <br/>
