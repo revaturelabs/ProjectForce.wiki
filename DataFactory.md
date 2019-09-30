@@ -8,8 +8,9 @@ Run "deleteTestData()" method to remove generated records.
 ## Updates <br/>
 9/30/19<br/>
 + DataFactory v1.0
++ Added "Online" for locations and "Online Room" for rooms
 + Matched Track__c field in Project__c for Training__c and TrainerTrack__c
-+ Added deleteTestData() to remove all generated records by createTestData()
++ Added deleteTestData() method to remove all generated records by createTestData()
 
 9/27/19<br/>
 + Matched Track__c field in Training__c and TrainerTrack__c
