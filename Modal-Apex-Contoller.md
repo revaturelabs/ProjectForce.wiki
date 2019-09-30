@@ -24,31 +24,31 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## API References:<br/>
 name: getLocation()<br/>
-signiture: none<br/>
+signature: none<br/>
 return: list of Location__c sObjects<br/>
 <br/>
 
 name: getTrack()<br/>
-signiture: none<br/>
+signature: none<br/>
 return: list of Track__c sObjects<br/>
 <br/>
 
 name: getTrainer()<br/>
-signiture: String locationName, String trackName, Date startDateName<br/>
+signature: String locationName, String trackName, Date startDateName<br/>
 return: list of Trainer__c sObjects<br/>
 <br/>
 
 name: getProject()<br/>
-signiture: String trackName, Date startDateName<br/>
+signature: String trackName, Date startDateName<br/>
 return: list of Project__c sObjects<br/>
 <br/>
 
 name: getRoom()<br/>
-signiture: String locationName, Date startDateName<br/>
+signature: String locationName, Date startDateName<br/>
 return: list of Room__c sObjects<br/>
 <br/>
 
 name: save()<br/>
-signiture: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string newTrackName, date newStartDate<br/>
+signature: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string newTrackName, date newStartDate<br/>
 return: null<br/>
 <br/>
