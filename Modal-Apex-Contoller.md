@@ -7,6 +7,7 @@ Provide necessary methods for filtering and returning queried results as a sObje
 + added "online" locations, returns only "online room" and all tracks
 + added "all" for locations and tracks, returns all tracks and locations
 + added save method, allows user to update existing batch (training) information
++ moved all SOQL queries to the top; all SOQL queries are now called every time the modal initiates
 + tested all methods for positive and as restrictive user
 + 89% test coverage (did not test catching exception)
 
