@@ -3,6 +3,10 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 
 ## Updates:<br/>
+9/30/19
++ tested all methods for positive and as restrictive user
++ 89% test coverage (did not test catching exception)
+
 9/26/19
 + added "getProject(String trackName, Date startDateName)" method to return a list of projects based on track and start date selected
 + added "getRoom(String locationName, Date startDateName)" method to return a list of rooms based on location and start date selected
