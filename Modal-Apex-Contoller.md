@@ -48,4 +48,7 @@ signiture: String locationName, Date startDateName<br/>
 return: list of Room__c sObjects<br/>
 <br/>
 
-
+name: save()<br/>
+signiture: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, string newTrackName, date newStartDate
+return: null<br/>
+<br/>
