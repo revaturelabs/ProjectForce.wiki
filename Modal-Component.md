@@ -23,10 +23,54 @@ Selection:
   * The **access** attribute **must** be set to **global**.
 * <u>aura:attribute tags</u>
   * Used to define the attribute for the associated selected drop down buttons. 
-  * Plural **name** attributes such as **locations** (**NOTE**: Some of the other attribute tags may be similar but take not of the 's' at the end of their names) is used for displaying the list of information to the UI(user interface) as choices to be selected.
+  * Plural **name** attributes such as **locations** (**NOTE**: Some of the other attribute tags may be similar but take not of the 's' at the end of their names) is used for **displaying the list of information** to the UI(user interface) as choices to be selected.
   * Singular **name** attributes such as **selectedLocation** is used for:
     * taking in the user input from the UI(user interface).
-    * Setting the input in the js controller(client-side controller) and sending the info back to the apex controller(server-side controller).
+    * Setting the input in the **js controller(client-side controller)** and sending the information back to the **apex controller(server-side controller).**
     * Then updating the UI with the data that is filtered.
+* <u>section tag</u>
+  * Must have the following attributes:
+    * **role="dialog"**
+    * **tabindex="-1"**
+    * **aria-labelledby="modal-heading-01"**
+    * **aria-modal="true"**
+    * **aria-describedby="modal-content-id-1"**
+    * **class="slds-modal slds-fade-in-open slds-modal_small"**
+      * This is used for styling the modal.
+      * The **slds-modal_small** describes the size of the modal.
+* <u>div tags</u>
+  1. Used to apply the slds container class to the inside of the modal.
+      * **class="slds-modal__container"**
+  2. Used to define the styling of the background while the modal is in use.
+      * **class="slds-backdrop slds-backdrop_open"**
+* <u>span tag</u>
+  * Used to apply the slds class for styling the space around the content in the modal.
+  * **class="slds-modal__content slds-p-around_medium"**
+    * This specifies the content inside of the **span** to style it with a certain space.
+  * **id="modal-content-id-1"**  
+    * The id attributes defines an id.
 * <u>lightning:select tags</u>
-
+  * Used for creating a drop down button.
+  * Used for defining the following attributes:
+    * **name="selTrack" **
+      * Used to specify the name of the lightning tag.
+    * **label="Select a Track:"**
+      * Used for displaying the label next to the associated drop down.
+    * **aura:id="selTrack"**
+      * creates an id that can be utilized to specify the certain **lightning:select** tag.
+    * **value="{!v.updateTrack}"**
+      * Used to receive the information from the attribute set and display the list for the drop down buttons that can be selected.
+* <u>aura:iteration tags</u>
+  * Contains **two attributes**:
+    * **items="{!v.updateTracks}" **
+      * Receives the list of items back from the **JS controller**.
+    * **var="track"**
+      * Variable used to **loop** through the iterations and display each item in the list.
+  * Contains **<u>option tags</u>**:
+    * Uses the looping variable mentioned above to set the **text**, **value** and **selected**.
+    * **text="{!track.Name}**
+      * This is used to have a text that displays the name of the item in the drop down.
+    * **value="{!track.Name}"**
+      * This is used to get the value of the item in the list.
+    * **selected="{!track.selected}"**
+      * This is used to get the selected value of the drop down button.
