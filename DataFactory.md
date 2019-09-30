@@ -4,6 +4,12 @@
 Run "createTestData()" mothod to generate records on Trainer__c,Track__c, Location__c, Room__c, TrainerTrack__c, Projects__c and Training__c objects.  Number of records can be specified in the apex file by modifying the numOfRecords variable.  Locations can to inputed into the location section.
 <br/><br/>
 ## Updates <br/>
+9/30/19<br/>
++ Matched Track__c field in Project__c for Training__c and TrainerTrack__c
++ Added deleteTestData() to remove all generated records by createTestData()
+
+9/27/19<br/>
++ Matched Track__c field in Training__c and TrainerTrack__c
 
 9/26/19<br/>
 + Added Start Date field to Project__c and Training__c records
