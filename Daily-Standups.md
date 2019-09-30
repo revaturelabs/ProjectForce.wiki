@@ -1,1 +1,5 @@
-**<u>Daily Stand Up List:</u>**
+**<u>Daily Stand Up List:</u>**<br><br>
+**NOTE:** Some Daily Stand Ups have two parts Morning/Afternoon and some may only have one.<br><br>
+[DSUWk1:9-25-19](https://github.com/revaturelabs/ProjectForce/wiki/DSUWk1:9-25-19)<br>
+[DSUWk1:9-26-19](https://github.com/revaturelabs/ProjectForce/wiki/DSUWk1:9-26-19)<br>
+[DSUWk1:9-27-19](https://github.com/revaturelabs/ProjectForce/wiki/DSUWk1:9-27-2019)<br>
