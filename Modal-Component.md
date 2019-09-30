@@ -74,3 +74,15 @@ Selection:
       * This is used to get the value of the item in the list.
     * **selected="{!track.selected}"**
       * This is used to get the selected value of the drop down button.
+* <u>aura:footer tag</u>
+  * Used to create a **footer section** where we display our buttons.
+  * Uses class="slds-modal__footer" for styling the footer.
+  * Buttons include:
+    * **Save**
+      * Used to save the input that is selected.
+      * **class="slds-button slds-button_brand"**
+        * Used to style the save button.
+    * **Cancel**
+      * Used to close the modal.
+      * **class="slds-button slds-button_neutral"**
+        * Used to style the cancel button.
