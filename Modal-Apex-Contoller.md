@@ -4,6 +4,9 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## Updates:<br/>
 9/30/19
++ added "online" locations, returns only "online room" and all tracks
++ added "all" for locations and tracks, returns all tracks and locations
++ added save method, allows user to update existing batch (training) information
 + tested all methods for positive and as restrictive user
 + 89% test coverage (did not test catching exception)
 
