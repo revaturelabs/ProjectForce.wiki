@@ -4,8 +4,8 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## Updates:<br/>
 9/30/19
++ added "external" trainer, which shows up for every track and room
 + added "online" locations, returns only "online room" and all tracks
-+ added "all" for locations and tracks, returns all tracks and locations
 + added save method, allows user to update existing batch (training) information
 + moved all SOQL queries to the top; all SOQL queries are now called every time the modal initiates
 + tested all methods for positive and as restrictive user
