@@ -13,8 +13,9 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * Updates the selection drop downs when a filter option is selected.
   * Calls the helper functions (location, track, room, trainer, project).
 
-* **action for save button**
+* **save**
   * Handles the **onclick** event for the modal save button.
+  * checks to make sure the.
 
 * **action for cancel button**
   * Handles the **onclick** event for the modal cancel button.
