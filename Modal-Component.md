@@ -1,3 +1,8 @@
+# Modal Description
+Modal component allows a user to make adjustments to existing records in the database using filters and make selections using drop down list. The modal can be made visible by calling the **showModal** function.
+
+# Modal Actions
+
 Filter drop downs:
 * Location
 * Track
@@ -15,7 +20,7 @@ Selection:
 
 **Track**: User can select a Track.
 
-***
+# Details
 **Modal**
 * Using the SLDS classes designed for modal in a **div** tag using **slds-backdrop** and **slds-backdrop-open**.
 * <u>aura:component tag</u>
