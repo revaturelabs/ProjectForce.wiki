@@ -1,8 +1,8 @@
-**<u>Description</u>**
+# Description
 
 The JavaScript controller handles the Events and calls the functions in JavaScript helper to perform the logic.
-***
-**<u>modalController.JS Functions:</u>**
+
+# JavaScript Controller Functions:
 * **init**
   * This function initializes all the drop downs with default values.
   * runs when the modal is loaded.
@@ -19,8 +19,8 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 * **action for cancel button**
   * Handles the **onclick** event for the modal cancel button.
 
-***
-**<u>modalHelper.JS Functions:</u>**
+
+# JavaScript Helper Functions
 * **trainer**
   * Sets the default values for the trainer drop down.
   * Sets the default value of selected trainer to the first value in the list.
