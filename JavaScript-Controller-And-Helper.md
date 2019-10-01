@@ -59,3 +59,16 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 * **date**
   * Sets the default value for start date to today's date if the value is null.
   * Instantiates a new date object and sets the date for today.
+
+* **save**
+  * Handles the **onclick** event for the modal save button.
+  * passes parameters to the **Save** method in the Apex controller.
+  * Calls the a JavaScript function for a toast message if the save is successful.
+
+* **hideModal**
+  * Hides the modal by adding the hideModal CSS to the section tag.
+  * Removes the backdrop.
+
+* **showModal**
+  * Makes the modal visible by adding the backdrop and removing the hideModal CSS.
+
