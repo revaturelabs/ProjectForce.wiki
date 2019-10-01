@@ -15,10 +15,14 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 
 * **save**
   * Handles the **onclick** event for the modal save button.
-  * checks to make sure the.
+  * Checks to make sure the attributes fields for trainer, project and room is not set to null.
+  * Calls the hideModal function in the helper.
 
-* **action for cancel button**
-  * Handles the **onclick** event for the modal cancel button.
+* **hideModal**
+  * Hides the modal by calling the hideModal function in the helper.
+
+* **showModal**
+  * Makes the modal visible by calling the showModal function in the helper.
 
 
 # JavaScript Helper Functions
