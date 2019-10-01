@@ -6,6 +6,15 @@ Run "createTestData(integer NumOfRecords)" method to generate records on Trainer
 Run "deleteTestData()" method to remove generated records.
 <br/><br/>
 ## Updates <br/>
+
+10/1/19<br/>
++ DataFactory v1.2
++ Added batchDuration__c and ProjectStartDate__c under training__c Object
++ Removed Start_Date__c field from Project__c object
++ Projects are now randomly assigned to a batch with the same tracks
++ Track lists are now broken;  do not modify track list to add new tracks
++ Record sizes should be 20+ to get better distribution of data
+
 9/30/19<br/>
 
 + DataFactory v1.1
