@@ -7,6 +7,10 @@ Run "deleteTestData()" method to remove generated records.
 <br/><br/>
 ## Updates <br/>
 9/30/19<br/>
+
++ DataFactory v1.1
++ Added "External" trainer, which should be available for every track and location
++ Optimized room assignment algorithm
 + DataFactory v1.0
 + Added "Online" for locations and "Online Room" for rooms
 + Matched Track__c field in Project__c for Training__c and TrainerTrack__c
