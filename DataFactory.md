@@ -1,7 +1,7 @@
 # TestDataFactory Class <br/><br/>
 
 ## Description <br/>
-Run "createTestData()" method to generate records on Trainer__c,Track__c, Location__c, Room__c, TrainerTrack__c, Projects__c and Training__c objects.  Number of records can be specified in the apex file by modifying the numOfRecords variable.  Locations and tracks can be inputed into the location and tracks section. 
+Run "createTestData(integer NumOfRecords)" method to generate records on Trainer__c,Track__c, Location__c, Room__c, TrainerTrack__c, Projects__c and Training__c objects.  Number of records can be specified by changing the signature of the method.  Locations and tracks can be inputed into the location and tracks section of the apex class. 
 <br/><br/>
 Run "deleteTestData()" method to remove generated records.
 <br/><br/>
