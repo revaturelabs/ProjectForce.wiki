@@ -26,6 +26,15 @@ Selection:
 * <u>aura:component tag</u>
   * **<u>Must</u>** implement **force:lightningQuickActionWithoutHeader** and **force:appHostable**.
   * The **access** attribute **must** be set to **global**.
+* <u>aura:method tag</u>
+  * Allows the container component to call a method in this component.
+  * Uses the following **attributes**:
+    * **name="showModal"**
+      * Defines the name for the attribute.
+    * **action="{!c.showModal}"**
+      * Calls the function to be run from the **JS Controller**.
+    * **access="PUBLIC"**
+      * Sets the access for the component that you are calling the method for.
 * <u>aura:attribute tags</u>
   * Used to define the attribute for the associated selected drop down buttons. 
   * Plural **name** attributes such as **locations** (**NOTE**: Some of the other attribute tags may be similar but take not of the 's' at the end of their names) is used for **displaying the list of information** to the UI(user interface) as choices to be selected.
