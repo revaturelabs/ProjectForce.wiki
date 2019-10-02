@@ -53,8 +53,7 @@ Run "deleteTestData()" method to remove generated records.
 name: getTrainingsWithProjects() <br/>
 signature: none <br/>
 return: number of training with project in the future  <br/>
-description: R
 
 name:getOverlappedProject() <br/>
-signature: overlapCount <br/>
-return: null <br/>
+signature: none <br/>
+return: number of overlaps for projects (multiple overlapping projects counts as 1 overlap <br/>
