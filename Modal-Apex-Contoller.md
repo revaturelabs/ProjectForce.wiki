@@ -3,6 +3,12 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 
 ## Updates:<br/>
+
+10/1/19<br/>
++ Removed Start_date__c field reference under Project__c Object
++ Added reference to ProjectStartDate__c field under Training__c Object
++ Modified filter logic to reflect field changes, project filter is now based on ProjectStartDate__c field under Training__c Object
+
 9/30/19
 + added "external" trainer, which shows up for every track and room
 + added "online" locations, returns only "online room" and all tracks
