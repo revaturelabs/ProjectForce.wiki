@@ -3,10 +3,12 @@
 The JavaScript controller handles the Events and calls the functions in JavaScript helper to perform the logic.
 
 # JavaScript Controller Functions:
-* **init**
+
+* **showModal**
+  * Makes the modal visible by calling the showModal function in the helper.
   * This function initializes all the drop downs with default values.
-  * runs when the modal is loaded.
   * Calls the helper functions (location, track, date, room, trainer, project).
+  * can be called using the `<aura:method>` from another component.
 
 * **getFilter**
   * Handles the **onchange** event for the modal component.
@@ -21,9 +23,10 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 * **hideModal**
   * Hides the modal by calling the hideModal function in the helper.
 
-* **showModal**
-  * Makes the modal visible by calling the showModal function in the helper.
-
+* **doInit**
+  * This function initializes all the drop downs with default values.
+  * runs when the modal is loaded.
+  * Calls the helper functions (location, track, date, room, trainer, project).
 
 # JavaScript Helper Functions
 * **trainer**
@@ -71,4 +74,3 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 
 * **showModal**
   * Makes the modal visible by adding the backdrop and removing the hideModal CSS.
-
