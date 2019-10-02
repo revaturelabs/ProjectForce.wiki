@@ -35,13 +35,13 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## API References:<br/>
 name: getLocation()<br/>
-signature: none<br/>
-return: list of Location__c sObjects<br/>
+signature: string SelectedLocation(optional)<br/>
+return: list of Location__c sObjects with selected location being the first item<br/>
 <br/>
 
 name: getTrack()<br/>
-signature: none<br/>
-return: list of Track__c sObjects<br/>
+signature: string SelectedTrack(optional) <br/>
+return: list of Track__c sObjects with selected track being the first item<br/>
 <br/>
 
 name: getTrainer()<br/>
