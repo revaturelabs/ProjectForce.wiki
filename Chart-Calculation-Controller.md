@@ -7,7 +7,8 @@ Controller used for Chart calculation component.  Calculates scheduled batches w
 ## Updates <br/>
 
 10/1/19<br/>
-+ 
++ Added getTrainingsWithProjects() to count the number of planned batches with a project in the future.
++ Added getOverlappedProject() to count the number of overlaps for projects in the future.
 <br/><br/>
 
 ## References <br/>
