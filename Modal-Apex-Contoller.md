@@ -33,7 +33,7 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 
 
-## API References:<br/>
+## References:<br/>
 name: getLocation()<br/>
 signature: string SelectedLocation(optional)<br/>
 return: list of Location__c sObjects with selected location being the first item<br/>
