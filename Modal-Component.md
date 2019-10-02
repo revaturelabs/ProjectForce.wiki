@@ -24,7 +24,7 @@ Modal component allows a user to make adjustments to existing records in the dat
 
 # Details
 **Modal**
-* Using the SLDS classes designed for modal in a **div** tag using **slds-backdrop** and **slds-backdrop-open**.
+* Using the SLDS classes designed for modal in a `div` tag using `slds-backdrop` and `slds-backdrop-open`.
 * `<aura:component>`
   * **<u>Must</u>** implement `force:lightningQuickActionWithoutHeader` and `force:appHostable`.
   * The `access` attribute **must** be set to `global`.
