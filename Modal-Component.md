@@ -20,6 +20,7 @@ Modal component allows a user to make adjustments to existing records in the dat
 **Track**: User can select a Track.
 
 # Modal Action
+* Uses `<aura:method>` to call access the JS Controller from inside a **parent** component.
 
 # Details
 **Modal**
