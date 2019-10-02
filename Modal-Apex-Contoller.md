@@ -4,6 +4,10 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## Updates:<br/>
 
+10/2/19<br/>
++ Added getTrack(string SelectedTrack) method, return all tracks with the selected track being the first item
++ Added getLocation(string SelectedLocation) method, return all locations with the selected location being the first item
+
 10/1/19<br/>
 + Removed Start_date__c field reference under Project__c Object
 + Added reference to ProjectStartDate__c field under Training__c Object
