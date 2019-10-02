@@ -3,8 +3,7 @@
 ## Description <br/>
 Controller used for Chart calculation component.  Calculates scheduled batches with a project and overlapping project (same projects assigned to different batches that overlaps).  
 <br/><br/>
-Run "deleteTestData()" method to remove generated records.
-<br/><br/>
+
 ## Updates <br/>
 
 10/1/19<br/>
