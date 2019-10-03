@@ -11,12 +11,12 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * can be called using the `<aura:method>` from another component.
 
 * **getFilter**
-  * Handles the **onchange** event for the modal component.
+  * Handles the `onchange` event for the modal component.
   * Updates the selection drop downs when a filter option is selected.
   * Calls the helper functions (location, track, room, trainer, project).
 
 * **save**
-  * Handles the **onclick** event for the modal save button.
+  * Handles the `onclick` event for the modal save button.
   * Checks to make sure the attributes fields for trainer, project and room is not set to null.
   * Calls the hideModal function in the helper.
 
@@ -64,8 +64,8 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * Instantiates a new date object and sets the date for today.
 
 * **save**
-  * Handles the **onclick** event for the modal save button.
-  * passes parameters to the **Save** method in the Apex controller.
+  * Handles the `onclick` event for the modal save button.
+  * passes parameters to the `Save` method in the Apex controller.
   * Calls the a JavaScript function for a toast message if the save is successful.
 
 * **hideModal**
