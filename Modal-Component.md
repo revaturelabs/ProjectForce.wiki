@@ -90,6 +90,14 @@ Modal component allows a user to make adjustments to existing records in the dat
       * This is used to get the value of the item in the list.
     * `selected="{!track.selected}"`
       * This is used to get the selected value of the drop down button.
+* `<option>`
+  * Uses **three attributes**: `text`,`value` and `selected`.
+  * `text="{!location.Name}"`
+    * Displays the name of the default location.
+  * `value="{!location.Name}"`
+    * Returns the value for the location.
+  * `selected="{!location.selected == v.paramLocation}"`
+    * Sets the default value for when the modal is first loaded.
 * `<aura:footer>`
   * Used to create a `<footer>` section where we display our buttons.
   * Uses `class="slds-modal__footer"` for styling the footer.
