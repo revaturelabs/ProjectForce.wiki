@@ -5,6 +5,8 @@ Controller used for Chart calculation component.  Calculates scheduled batches w
 <br/><br/>
 
 ## Updates <br/>
+10/3/19<br/>
++ Added getNumProjects() to count the total number of projects.
 
 10/1/19<br/>
 + Added getTrainingsWithProjects() to count the number of planned batches with a project in the future.
