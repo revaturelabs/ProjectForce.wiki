@@ -5,6 +5,8 @@ Provide necessary methods for filtering and returning queried results as a sObje
 ## Updates:<br/>
 
 10/3/19<br/>
++ Modified the signature of two methods to getLocation(string trainingID) and getTrack(string trainingID)
++ Removed no signature methods getLocation() and getTrack()
 + Fixed ordering logic for getLocation and getTrack method, the order should show up correctly now
 
 10/2/19<br/>
