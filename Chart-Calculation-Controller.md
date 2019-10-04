@@ -21,3 +21,7 @@ return: number of training with project in the future  <br/>
 name:getOverlappedProject() <br/>
 signature: none <br/>
 return: number of overlaps for projects (multiple overlapping projects counts as 1 overlap <br/>
+
+name:getNumProject() <br/>
+signature: none <br/>
+return: number of projects currently active<br/>
