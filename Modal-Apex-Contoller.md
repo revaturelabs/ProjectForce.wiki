@@ -4,6 +4,9 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## Updates:<br/>
 
+10/3/19<br/>
++ Fixed ordering logic for getLocation and getTrack method, the order should show up correctly now
+
 10/2/19<br/>
 + Added getTrack(string SelectedTrack) method, return all tracks with the selected track being the first item
 + Added getLocation(string SelectedLocation) method, return all locations with the selected location being the first item
