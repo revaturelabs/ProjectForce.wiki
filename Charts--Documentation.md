@@ -90,6 +90,11 @@ add the following below aura:component:
 })
 
 ```
+4. Chart JS has some limitations, the labels for y-axis can be changed but the x-axis can only take in integers as data.
+```apex
+
+```
+
 4. Create a harness for your component, FILE> NEW> LIGHTNING APPLICATION, and call the previously created component
 ```apex
 <aura:application >
