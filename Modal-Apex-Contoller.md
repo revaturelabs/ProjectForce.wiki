@@ -42,27 +42,27 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## References:<br/>
 name: `getLocation()` <br/>
-signature: String trainingID(optional) <br/>
-function: reorder the list and set the first value of the list to the location of the trainingId<br/>
+signature: String `trainingID(optional)` <br/>
+function: reorder the list and set the first value of the list to the location of the `trainingId`<br/>
 return: list of **Location__c** sObjects with selected location being the first item<br/>
 <br/>
 
 name: `getTrack()` <br/>
-signature: String trainingID(optional) <br/>
-function: reorder the list and set the first value of the list to the track of the trainingId<br/>
+signature: String `trainingID(optional)` <br/>
+function: reorder the list and set the first value of the list to the track of the `trainingId`<br/>
 return: list of **Track__c** sObjects with selected track being the first item<br/>
 <br/>
 
 name: `getTrainer()` <br/>
-signature: String _locationName_, String _trackName_, Date _startDateName_, String _trainingID_(optional)<br/>
+signature: String `locationName`, String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
 purpose: Filter and return a list of trainer based on the 3(4) passed signatures. External trainer will be available for all locations. <br/>
 function: <br/>
-1. Map **Trainer__c** with **start_Date__c**  to _trainerStartDateMap_ and obtain the _filterByDateTrainerList_ based on _startDateName_.
-2. Map **Trainer__c** with **Location__c**  to _trainerLocationMapand_ obtain the _filterByLocationTrainerList_ based on _locationName_.
-3. Map **Trainer__c** with **Track__c**  to _trainerTrackMapobtain_ the _filterByTrackTrainerList_ based on _trackName_.
-4. Filter _filterByDateTrainerList_ with _filterByTrackTrainerList_ and _filterByLocationTrainerList_ and store intersect to _finalTrainerList_.
-5. If _LocationName_ is Online return _filterByTrackTrainerList_ else return _finalTrainerList_
-6. reorder the list and set the first value of the list to the track of the _trainingId_<br/>
+1. Map **Trainer__c** with **start_Date__c**  to `trainerStartDateMap` and obtain the `filterByDateTrainerList` based on `startDateName`.
+2. Map **Trainer__c** with **Location__c**  to `trainerLocationMapand` obtain the `filterByLocationTrainerList` based on `locationName`.
+3. Map **Trainer__c** with **Track__c**  to `trainerTrackMapobtain` the `filterByTrackTrainerList` based on `trackName`.
+4. Filter `filterByDateTrainerList` with `filterByTrackTrainerList` and `filterByLocationTrainerList` and store intersect to `finalTrainerList`.
+5. If `LocationName` is Online return `filterByTrackTrainerList` else return `finalTrainerList`
+6. reorder the list and set the first value of the list to the track of the `trainingId`<br/>
 
 return: list of **Trainer__c** sObjects<br/>
 <br/>
