@@ -42,23 +42,23 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## References:<br/>
 #### name: `getLocation()` <br/> ####
-signature: String `trainingID(optional)` <br/>
-purpose: Return a list of locations based on the 0(1) passed signature. <br/>
-function: reorder the list and set the first value of the list to the location of the `trainingId`<br/>
-return: list of **Location__c** sObjects with selected location being the first item<br/>
+Signature: String `trainingID(optional)` <br/>
+Purpose: Return a list of locations based on the 0(1) passed signature. <br/>
+Function: reorder the list and set the first value of the list to the location of the `trainingId`<br/>
+Return: list of **Location__c** sObjects with selected location being the first item<br/>
 <br/>
 
 #### name: `getTrack()` <br/> ####
-signature: String `trainingID(optional)` <br/>
-purpose: Return a list of tracks based on the 0(1) passed signature. <br/>
-function: reorder the list and set the first value of the list to the track of the `trainingId`<br/>
-return: list of **Track__c** sObjects with selected track being the first item<br/>
+Signature: String `trainingID(optional)` <br/>
+Purpose: Return a list of tracks based on the 0(1) passed signature. <br/>
+Function: reorder the list and set the first value of the list to the track of the `trainingId`<br/>
+Return: list of **Track__c** sObjects with selected track being the first item<br/>
 <br/>
 
 #### name: `getTrainer()` <br/> ####
-signature: String `locationName`, String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
-purpose: Filter and return a list of trainers based on the 3(4) passed signatures. External trainer will be available for all locations. <br/>
-function: <br/>
+Signature: String `locationName`, String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
+Purpose: Filter and return a list of trainers based on the 3(4) passed signatures. External trainer will be available for all locations. <br/>
+Function: <br/>
 1. Map **Trainer__c** with **start_Date__c**  to `trainerStartDateMap` and obtain the `filterByDateTrainerList` based on `startDateName`.
 2. Map **Trainer__c** with **Location__c**  to `trainerLocationMapand` obtain the `filterByLocationTrainerList` based on `locationName`.
 3. Map **Trainer__c** with **Track__c**  to `trainerTrackMapobtain` the `filterByTrackTrainerList` based on `trackName`.
@@ -66,31 +66,31 @@ function: <br/>
 5. If `LocationName` is Online return `filterByTrackTrainerList` else return `finalTrainerList`
 6. reorder the list and set the first value of the list to the track of the `trainingId`<br/>
 
-return: list of **Trainer__c** sObjects<br/>
+Return: list of **Trainer__c** sObjects<br/>
 <br/>
 
 #### name: `getProject()` <br/> ####
-signature: String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
-purpose: Filter and return a list of projects based on the 2(3) passed signatures. <br/>
-function: 
+Signature: String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
+Purpose: Filter and return a list of projects based on the 2(3) passed signatures. <br/>
+Function: 
 1. Iterate over `ProjectList` and filter out projects that do not have the same `trackName` and before `startDateName` while making sure sub query size is not 0.
 2. reorder the list and set the first value of the list to the location of the `trainingId`<br/>
 
-return: list of **Project__c** sObjects<br/>
+Return: list of **Project__c** sObjects<br/>
 <br/>
 
 #### name: `getRoom()` <br/> ####
-signature: String `locationName`, Date `startDateName`, String `trainingID`(optional)<br/>
-purpose: Filter and return a list of rooms based on the 2(3) passed signatures. <br/>
-function:
+Signature: String `locationName`, Date `startDateName`, String `trainingID`(optional)<br/>
+Purpose: Filter and return a list of rooms based on the 2(3) passed signatures. <br/>
+Function:
 1. Map **Room__c** with **start_Date__c**  to `roomStartDateMap` and obtain the `secondFilterRoomList` based on `startDateName`.
 2. Filter `filterRoomList` based on `locationName`
 4. Iterate over `filterRoomList` and filter out room that are not contained in `secondFilterRoomList`.
 3. reorder the list and set the first value of the list to the room of the `trainingId`<br/>
-return: list of **Room__c** sObjects<br/>
+Return: list of **Room__c** sObjects<br/>
 <br/>
 
 #### name: `save()` <br/> ####
-signature: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string newTrackName, date newStartDate<br/>
-return: null<br/>
+Signature: Id `trainingId`, string `newTrainerName`, string `newProjectName`, string `newRoomName`, string `newTrackName`, date `newStartDate`<br/>
+Return: null<br/>
 <br/>
