@@ -41,21 +41,21 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 
 ## References:<br/>
-name: `getLocation()` <br/>
+#### name: `getLocation()` <br/> ####
 signature: String `trainingID(optional)` <br/>
 purpose: Return a list of locations based on the 0(1) passed signature. <br/>
 function: reorder the list and set the first value of the list to the location of the `trainingId`<br/>
 return: list of **Location__c** sObjects with selected location being the first item<br/>
 <br/>
 
-name: `getTrack()` <br/>
+#### name: `getTrack()` <br/> ####
 signature: String `trainingID(optional)` <br/>
 purpose: Return a list of tracks based on the 0(1) passed signature. <br/>
 function: reorder the list and set the first value of the list to the track of the `trainingId`<br/>
 return: list of **Track__c** sObjects with selected track being the first item<br/>
 <br/>
 
-name: `getTrainer()` <br/>
+#### name: `getTrainer()` <br/> ####
 signature: String `locationName`, String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
 purpose: Filter and return a list of trainers based on the 3(4) passed signatures. External trainer will be available for all locations. <br/>
 function: <br/>
@@ -69,7 +69,7 @@ function: <br/>
 return: list of **Trainer__c** sObjects<br/>
 <br/>
 
-name: `getProject()` <br/>
+#### name: `getProject()` <br/> ####
 signature: String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
 purpose: Filter and return a list of projects based on the 2(3) passed signatures. <br/>
 function: 
@@ -79,7 +79,7 @@ function:
 return: list of **Project__c** sObjects<br/>
 <br/>
 
-name: `getRoom()` <br/>
+#### name: `getRoom()` <br/> ####
 signature: String `locationName`, Date `startDateName`, String `trainingID`(optional)<br/>
 purpose: Filter and return a list of rooms based on the 2(3) passed signatures. <br/>
 function:
@@ -90,7 +90,7 @@ function:
 return: list of **Room__c** sObjects<br/>
 <br/>
 
-name: `save()` <br/>
+#### name: `save()` <br/> ####
 signature: Id trainingId, string newTrainerName, string newProjectName, string newRoomName, &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string newTrackName, date newStartDate<br/>
 return: null<br/>
 <br/>
