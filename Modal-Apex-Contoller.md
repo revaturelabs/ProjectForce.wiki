@@ -70,16 +70,23 @@ return: list of **Trainer__c** sObjects<br/>
 <br/>
 
 name: `getProject()` <br/>
-signature: String `trackName`, Date `startDateName`<br/>
+signature: String `trackName`, Date `startDateName`, String `trainingID`(optional)<br/>
 purpose: Filter and return a list of projects based on the 2(3) passed signatures. <br/>
 function: 
-1. Iterate over `ProjectList` and filter out projects that does not have the same `trackName` and before `startDateName` while making sure sub query size is not 0.
+1. Iterate over `ProjectList` and filter out projects that do not have the same `trackName` and before `startDateName` while making sure sub query size is not 0.
 2. reorder the list and set the first value of the list to the location of the `trainingId`<br/>
+
 return: list of **Project__c** sObjects<br/>
 <br/>
 
 name: `getRoom()` <br/>
-signature: String locationName, Date startDateName<br/>
+signature: String `locationName`, Date `startDateName`, String `trainingID`(optional)<br/>
+purpose: Filter and return a list of rooms based on the 2(3) passed signatures. <br/>
+function:
+1. Map **Room__c** with **start_Date__c**  to `roomStartDateMap` and obtain the `secondFilterRoomList` based on `startDateName`.
+2. Filter `filterRoomList` based on `locationName`
+4. Iterate over `filterRoomList` and filter out room that are not contained in `secondFilterRoomList`.
+3. reorder the list and set the first value of the list to the room of the `trainingId`<br/>
 return: list of **Room__c** sObjects<br/>
 <br/>
 
