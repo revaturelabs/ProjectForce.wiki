@@ -5,17 +5,17 @@ Gantt chart source code referenced in this document can be found at [codepen](ht
 _Required files:_
  [chart.js](https://github.com/chartjs/Chart.js/releases/download/v2.8.0/Chart.js)
 ***
-_components:_
- ### Chartcomponent.cmp
- ### ChartComponent.css
- ### ChartComponentController.js
-### ChartComponentHelper.js
+## Components:
+* _Chartcomponent.cmp_
+* _ChartComponent.css_
+* _ChartComponentController.js_
+* _ChartComponentHelper.js_
 ### GanttController.apxc
 ***
 #  Chartcomponent.cmp
- * calls the apex controller, and javascript controller (GanttController.apxc, ChartComponentController.js)
-      - calls Chart.js static resource. 
-      - set filter section, sorting and color.
+ * Calls the apex controller, and javascript controller (GanttController.apxc, ChartComponentController.js)
+      - Calls Chart.js static resource. 
+      - Set filter section, sorting and color.
       - Displays Gantt Chart.
 
 ***
@@ -29,21 +29,21 @@ _components:_
   - Array that takes an integers and returns a date
   - Event function upon click that lets you update the data and save/update changes
   - Charts options; yAxis/XAxis/Hover/Display
-  - calls apex controller method.
-  - runs sort function based on clickevent.
-  - applies color changes based on clickevent.
-  - runs filters based on clickevent.
+  - Calls apex controller method.
+  - Runs sort function based on clickevent.
+  - Applies color changes based on clickevent.
+  - Runs filters based on clickevent.
   - Calls helper function to create chart.
 ***
 # ChartComponentHelper.js
- - bubble sorts based on filter
- - creates chart
- - updates data
- - converts dates into integers
- - runs filter and applies colors
+ - Bubble sorts based on filter
+ - Creates chart
+ - Updates data
+ - Converts dates into integers
+ - Runs filter and applies colors
 ***
 # GanttController.apxc
- - Queries database for Name, TrainingId, project, room, trainer, startDate, and location. 
+ - Queries database for **_Name_**, **_TrainingId_**, **_project_**, **room**, **_trainer_**, **_startDate_** , and **_location_**. 
 
       
 
