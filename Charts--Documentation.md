@@ -5,6 +5,10 @@ Gantt chart source code referenced in this document can be found at [codepen](ht
 _Required files:_
  [chart.js](https://github.com/chartjs/Chart.js/releases/download/v2.8.0/Chart.js)
 ***
+_components:_
+ ### newD3comp.cmp
+
+***
 1. Add the chart.js file to the static resources through the setup UI (search 'Static Resources').
 2. In the developers console, select FILE > NEW > LIGHTNING COMPONENT 
 add the following below aura:component:
