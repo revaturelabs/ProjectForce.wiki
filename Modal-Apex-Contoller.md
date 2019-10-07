@@ -42,19 +42,27 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 ## References:<br/>
 name: `getLocation()` <br/>
-signature: string trainingID(optional) <br/>
+signature: String trainingID(optional) <br/>
 function: reorder the list and set the first value of the list to the location of the trainingId<br/>
 return: list of **Location__c** sObjects with selected location being the first item<br/>
 <br/>
 
 name: `getTrack()` <br/>
-signature: string trainingID(optional) <br/>
+signature: String trainingID(optional) <br/>
 function: reorder the list and set the first value of the list to the track of the trainingId<br/>
 return: list of **Track__c** sObjects with selected track being the first item<br/>
 <br/>
 
 name: `getTrainer()` <br/>
-signature: String locationName, String trackName, Date startDateName<br/>
+signature: String locationName, String trackName, Date startDateName, String trainingID(optional)<br/>
+function: <br/>
+1. Map **Trainer__c** with **start_Date__c**  to trainerStartDateMap and obtain the filterByDateTrainerList based on startDateName.
+2. Map **Trainer__c** with **Location__c**  to trainerLocationMapand obtain the filterByLocationTrainerList based on locationName.
+3. Map **Trainer__c** with **Track__c**  to trainerTrackMapobtain the filterByTrackTrainerList based on trackName.
+4. Filter filterByDateTrainerList with filterByTrackTrainerList and filterByLocationTrainerList and store intersect to finalTrainerList.
+5. If LocationName is Online return filterByTrackTrainerList else return finalTrainerList
+6. reorder the list and set the first value of the list to the track of the trainingId<br/>
+
 return: list of **Trainer__c** sObjects<br/>
 <br/>
 
