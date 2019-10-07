@@ -2,6 +2,13 @@
 Provide necessary methods for filtering and returning queried results as a sObject List back to the Javascript controller.  Queries and filter calculations are all done within the server size apex controller.
 
 
+
+## Known Issues:<br/>
++ getTrainer at line 162, getRoom at line 338 and getProject at line 508 currently not working
++ getProject method at line 508 was working properly, but was commented out due to the other two now working
++ For getRoom method, the `secondFilterRoomList` at line 353 filters out all the rooms, leaving an index out of bound error later on.  This filter should only filter out trainings that started before the start date parameter passed in
+
+
 ## Updates:<br/>
 10/4/19<br/>
 + Modified the signature of two methods to getLocation(string trainingID) and getTrack(string trainingID)
