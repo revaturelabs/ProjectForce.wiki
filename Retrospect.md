@@ -52,6 +52,11 @@
 * Configured Tooltips to present data
 * Bug Expert
 
+#### What went well?
+Once we were able to add the open source horizontal bar chart, it was easy to see how we can represent our Salesforce data on the chart. Another thing that went extrememly well was implementing pair programming. With pair programming we were able to solve many bugs very quickly.
+#### What could've gone better?
+During this iteration of Project 3, we faced many challenges and were pretty happy with our results. Some issues that we came across was trying to implement a chart on Lightning. We first tried to use D3 charts and with no results after 2-3 days we decided to move onto Chart.js. Another issue was that Chart.js doesn't have a gantt chart library. So we decided to make a horizontal floating bar chart which worked just as well. Overall just finding a chart to use in Lightning.
+
 # Frank Yang
 * Developed apex controller for the modal filter logic
 * Created and updated test data factory for development
