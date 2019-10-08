@@ -21,3 +21,10 @@ Chartjs has limitations; one limitation is the data inserted onto the chart can 
 * Created chart calculation aura component, as well as the js and apex controller
 * Wrote test classes for all apex classes
 * worked with integration team to integrate chart component and modal component
+
+# William Brown
+* Created the chart
+* Successfully impletmented Chart.js into Lightning Aura
+* Modifications to Filter Methods
+* Configured Tooltips to present data
+* Bug Expert
