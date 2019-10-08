@@ -55,3 +55,19 @@ Chartjs has limitations; one limitation is the data inserted onto the chart can 
 Learned alot from paired programming. Making and improving test data factory. <br/>
 #### What could've gone better?
 The modal could be more complete. Could use more time. <br/>
+
+# Jabed Hossain
+
+**What we accomplished**
+
+* Completed the Modal actions and the Modal functions 
+
+**What went well?**
+* I was able to style the modal with Revature colors.
+* Modal was incorporated into the chart component. 
+* Modal is able to save changes to the database.
+* Passing parameters from one component to another.
+
+
+**What could’ve gone better?**
+* Issues with debugging code and finding what is causing a bug.  
