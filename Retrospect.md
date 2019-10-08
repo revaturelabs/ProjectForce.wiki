@@ -10,11 +10,27 @@ Chartjs has limitations; one limitation is the data inserted onto the chart can 
 
 # Geoffrey Murray
 * Created the Chart
-* Populated the chart with information
-* Created Sort Methods
-* Created Filter Methods
-* Created Color Selectors
+** Populated the chart with information
+** Created Sort Methods
+** Created Filter Methods
+** Created Color Selectors
+** Created Update Method
 
+## What Went Well
+* Sort was a rehash of a former assignment, and thus, was pretty easy to shoehorn in.
+* Update method didn't take too much effort either.
+* Paired Programming helped catch some of the easier fixes early, and having a second voice helped provide another point of view.
+* Smaller teams meant less overhead organization requirements. Communication was fast, efficient, and clear.
+
+## What Did Not Go Well
+* Deciding on the chart library was difficult.
+** This was more due to the library initially chosen didn't inherently include Gantt Chart functionality, and the open-source library that added Gantt Chart functionality was outdated. This led to time wasted working with outdated properties and methods.
+* Organizing the files in the format requested was a challenge due to lack of experience creating/working with packages
+
+## Take-aways
+* Set up file system early. This way, there's less to move, and fewer consequences to incorrect moves.
+* Maintain copies of old code- you never know when a previous project can be modified to suit your needs.
+* In initial library scouting, ensure that open-source additions are updated to the most recent version of the library. This prevents time being wasted working with out-dated code.
 # Ying
 * Updated functionalities of test data factory
 * Completed filtering and sorting logic within apex modal controller
