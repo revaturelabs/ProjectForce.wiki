@@ -10,11 +10,11 @@ Chartjs has limitations; one limitation is the data inserted onto the chart can 
 
 # Geoffrey Murray
 * Created the Chart
-* * Populated the chart with information
-* * Created Sort Methods
-* * Created Filter Methods
-* * Created Color Selectors
-* * Created Update Method
+ * Populated the chart with information
+ * Created Sort Methods
+ * Created Filter Methods
+ * Created Color Selectors
+ * Created Update Method
 
 ### What Went Well
 * Sort was a rehash of a former assignment, and thus, was pretty easy to shoehorn in.
