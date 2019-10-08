@@ -28,3 +28,14 @@ Chartjs has limitations; one limitation is the data inserted onto the chart can 
 * Modifications to Filter Methods
 * Configured Tooltips to present data
 * Bug Expert
+
+# Frank Yang
+* Developed apex controller for the modal filter logic
+* Created and updated test data factory for development
+* Wrote chart calculation component and apex controller
+* Tested the apex modal controller 
+
+#### What went well? 
+Learned alot from paired programming. Making and improving test data factory. <br/>
+#### What could've gone better?
+The modal could be more complete. Could use more time. <br/>
