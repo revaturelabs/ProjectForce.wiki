@@ -1,4 +1,6 @@
 # ProjectForce Wiki <br/>
+## Overview 
+This project is nice!
 
 ## Chart Component
 Chart component displays the gantt chart with records from the database. Contains information like batch, project name, project trainer, start date. Let the user filter, sort or change the color of the gant chart. <br/>
