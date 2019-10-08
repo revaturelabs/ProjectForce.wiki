@@ -3,27 +3,29 @@
 Gantt chart source code referenced in this document can be found at [codepen](https://codepen.io/pursianKatze/pen/OmbWvZ )
 ##  **Getting Started**
 _Required files:_
- [chart.js](https://github.com/chartjs/Chart.js/releases/download/v2.8.0/Chart.js)
+ [chart.js](https://github.com/chartjs/Chart.js/releases/download/v2.8.0/Chart.js)<br/>
+* Save that as a static resource
 ***
-## Components:
+# Components:
 * _Chartcomponent.cmp_
 * _ChartComponent.css_
 * _ChartComponentController.js_
 * _ChartComponentHelper.js_
-### GanttController.apxc
+* GanttController.apxc
+
 ***
-#  Chartcomponent.cmp
+###  Chartcomponent.cmp
  * Calls the apex controller, and javascript controller (GanttController.apxc, ChartComponentController.js)
       - Calls Chart.js static resource. 
       - Set filter section, sorting and color.
       - Displays Gantt Chart.
 
 ***
-# GanttComponent.css 
+### GanttComponent.css 
 * Adds styling to the page.
 
 ***
-# ChartComponentController.js
+### ChartComponentController.js
 
 * Client side controller
   - Array that takes an integers and returns a date
@@ -35,14 +37,14 @@ _Required files:_
   - Runs filters based on clickevent.
   - Calls helper function to create chart.
 ***
-# ChartComponentHelper.js
+### ChartComponentHelper.js
  - Bubble sorts based on filter
  - Creates chart
  - Updates data
  - Converts dates into integers
  - Runs filter and applies colors
 ***
-# GanttController.apxc
+### GanttController.apxc
  - Queries database for **_Name_**, **_TrainingId_**, **_project_**, **room**, **_trainer_**, **_startDate_** , and **_location_**. 
 
       
