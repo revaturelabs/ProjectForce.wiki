@@ -14,3 +14,10 @@ Chartjs has limitations; one limitation is the data inserted onto the chart can 
 * Created Sort Methods
 * Created Filter Methods
 * Created Color Selectors
+
+# Ying
+* Updated functionalities of test data factory
+* Completed filtering and sorting logic within apex modal controller
+* Created chart calculation aura component, as well as the js and apex controller
+* Wrote test classes for all apex classes
+* worked with integration team to integrate chart component and modal component
