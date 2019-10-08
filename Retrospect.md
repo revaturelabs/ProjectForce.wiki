@@ -1,11 +1,14 @@
 # Joe
 
-**What went well?** <br/>
+**Accomplished** <br/>
 * Created the chart
 * Y-Axis, X-Axis with labels
 * Query and inserted the data onto Gantt Chart
 * Conversion from Date to Integer then Integer to Date
 * Got data to show upon hovering over the chart component; unfinished
+
+**What went well?** <br/>
+* Query and inserted the data onto Gantt Chart
 
 **What could've gone better?** <br/>
 * Chartjs has limitations; one limitation is the data inserted onto the chart can only contain integers, thus, I created a work around by converting the date into 365 days or 366 based on leap years. Then reconvert it back on a array to display the date. If I had the time I would of used a different chart.
