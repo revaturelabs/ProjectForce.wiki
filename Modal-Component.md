@@ -110,3 +110,7 @@ Modal component allows a user to make adjustments to existing records in the dat
       * Used to close the modal.
       * `class="slds-button slds-button_neutral"`
         * Used to style the cancel button.
+
+# Known Issues
+* The date is being set to the current date. It does not reflect the start date of the selected training on the chart.
+* Room and Trainer filters are not filtered by default.
