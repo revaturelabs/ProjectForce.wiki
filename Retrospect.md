@@ -83,3 +83,17 @@ The modal could be more complete. Could use more time. <br/>
 
 **What could’ve gone better?**
 * Issues with debugging code and finding what is causing a bug.  
+
+
+# Vinny
+* Created the Data Model.
+* Utilized eXtreme programming to create a Modal Component using paired programming.
+* Created the Modal to edit the information on the charts.
+* Styled the Modal to meet the user requirements.
+
+**What went well?**<br>
+When building the modal, the process of development was going very smoothly.
+Able to style the modal using CSS to get the correct styling for the requirements easily.
+
+**What could have went better?**<br>
+There was an issue where we couldn’t get default values set for Rooms and Trainers.
