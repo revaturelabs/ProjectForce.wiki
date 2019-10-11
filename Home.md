@@ -1,6 +1,14 @@
 # ProjectForce Wiki <br/>
 ## Overview 
-This project is nice!
+This project is nice!<br/>
+Steps to install the packages. 
+1. Create a fresh dev hub.
+2. Install the BaseObject Package
+3. Install ModalComponent Package
+4. Install ChartCalculation Package
+5. Install ChartComponent Package
+6. Run the testDataFactory to create test records
+
 
 ## Chart Component
 Chart component displays the gantt chart with records from the database. Contains information like batch, project name, project trainer, start date. Let the user filter, sort or change the color of the gant chart. <br/>
