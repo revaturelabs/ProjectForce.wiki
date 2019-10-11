@@ -1,7 +1,7 @@
 # ProjectForce Wiki <br/>
 ## Overview 
-This project is nice!<br/>
-Steps to install the packages. 
+For component based package installation use the following instructions<br/>
+Steps to install the packages: 
 1. Create a fresh dev hub.
 2. Overwrite the package.xml
 3. Install PFBaseObject Package
