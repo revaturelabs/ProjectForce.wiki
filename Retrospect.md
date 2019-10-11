@@ -38,12 +38,25 @@
 * Set up file system early. This way, there's less to move, and fewer consequences to incorrect moves.
 * Maintain copies of old code- you never know when a previous project can be modified to suit your needs.
 * In initial library scouting, ensure that open-source additions are updated to the most recent version of the library. This prevents time being wasted working with out-dated code.
+
 # Ying
+**Accomplished** <br/>
 * Updated functionalities of test data factory
 * Completed filtering and sorting logic within apex modal controller
 * Created chart calculation aura component, as well as the js and apex controller
 * Wrote test classes for all apex classes
 * worked with integration team to integrate chart component and modal component
+
+#### What went well?<br/>
+Integrating the modal action with the chart team went smoothly.  There were a little trouble retrieving the training ID based on chart components clicked, but was able to use getElementsAtEvent(e) method to make it work.  Major bugs are fixed for data factory and modal apex components. <br/>
+
+#### What Did Not Go Well
+Default values for project, room and trainer are not loaded from the element clicked.  Code are in modal apex controller, but not connected to the js controller at the moment.  
+
+#### Take Aways
+Determine all requirement at the beginning of a sprint.  Added requirements are less likely to get completed on time.  Leave extra time for integration; unexpected bug may error while integration, and more development time may be needed to fix code.
+
+
 
 # William Brown
 * Created the chart
