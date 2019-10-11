@@ -10,7 +10,6 @@ Steps to install the packages:
 6. Install PFChartComponent Package
 7. Run the testDataFactory class in PFModalComponent Package to create test records
 
-## Overview
 Steps to install the package with full application:
 1. Create a new ORG.
 2. Clone [Full Package](https://github.com/revaturelabs/ProjectForce/tree/Pushes-Everything)
