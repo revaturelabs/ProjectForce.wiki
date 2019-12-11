@@ -8,3 +8,12 @@ This component serves as a container for the Task List and Kanban Backlog views.
 |---------|--------|
 | project | String |
 
+**Event Handler**
+
+*init*
+* When the user selects the `View Backlogs` button on the Timeline Modal, a projectId is passed through the URL. This handler retrieves that Id and uses it to populate the Task List and Kanban Backlog views.
+
+**Children Components**
+
+* Kanban Accordion: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogAccordion) | Wiki
+
