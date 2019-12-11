@@ -1,6 +1,6 @@
 [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogAccordion)
 
-This component is in charge of managing the Task List for the Kanban. 
+This component is in charge of managing the Task List for the Backlog. 
 
 **Attributes**
 
