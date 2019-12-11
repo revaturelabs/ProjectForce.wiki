@@ -2,6 +2,11 @@
 
 This component serves as a container for the Task List and Kanban Backlog views.
 
+**Interfaces**
+
+* [force:appHostable](https://developer.salesforce.com/docs/component-library/bundle/force:appHostable/documentation)
+* [lightning:isUrlAddressable](https://developer.salesforce.com/docs/component-library/bundle/lightning:isUrlAddressable/documentation)
+
 **Attributes**
 
 | Name    | Type   | Description |
