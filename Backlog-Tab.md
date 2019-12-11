@@ -15,5 +15,6 @@ This component serves as a container for the Task List and Kanban Backlog views.
 
 **Children Components**
 
-* Kanban Accordion: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogAccordion) | Wiki
+* KanbanAccordion: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogAccordion) | Wiki
+* KanbanProject: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/KanbanProject) | Wiki
 
