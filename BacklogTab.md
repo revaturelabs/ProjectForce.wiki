@@ -18,3 +18,7 @@ This component serves as a container for the Task List and Kanban Backlog views.
 * KanbanAccordion: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogAccordion) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/BacklogAccordion)
 * KanbanProject: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/KanbanProject) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/KanbanProject)
 
+**Client-Side Controller**
+
+* doInit - Retrieves the projectId from the URL and stores the value inside of the `project` attribute.
+* refresh - When the `Tasks` tab is selected, this method refreshes the `BacklogAccordion` component.
