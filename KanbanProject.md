@@ -38,21 +38,20 @@ This component is in charge of managing the Kanban board for the Backlog object.
 | name    | value   | action | event |
 |---------|---------|--------|-------|
 | init | this | c.doInit ||
-| droppedOnColumn | c:droppedOnColumn | c.droppedHandler |
+| droppedOnColumn || c.droppedHandler | c:droppedOnColumn |
 
- 
 
 **Children Components**
 
-* BacklogInline: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogInline) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/BacklogInline)
+* KanbanColumn: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/KanbanColumn) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/droppedOnColumn.evt)
 
 **Client-Side Controller**
 
-* doInit - Gets the Tasks from the server and populates the Task List.
-* handleOpenClose - When the `Story` column header is selected, expand all of the accordions.
-* filter - Handles when user wants to filter.
-* sort - Handles when user wants to sort.
-* saveEdits - Persist the changes made from the user when using inline editing.
+* doInit - Gets the Tasks from the server and populates the Kanban board.
+* droppedandler - Handles when a Task is dropped on a column.
+* openModel 
+* closeModal
+* saveCard
 
 **Server-Side Controller**
 
