@@ -1,21 +1,26 @@
 [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BatchAndProjectTables)
 
-This component displays various metrics on the status of projects.
+This component serves as a container for the Batch and Project tables.
 
 **Attributes**
 
-| name    | type   |
-|---------|--------|
-| trainingsWithProjects | Integer |
-| overlappedProjects | Integer |
-| numberOfProjects | Integer |
+| name    | type   | default |
+|---------|--------|---------|
+| tableHeight | String | 300 |
+| selectedBatchIds | List ||
+| color | String | C307C3 |
 
 **Event Handler**
 
-| name | value | action |
+| name | event | action |
 |------|-------|--------|
-| init | this | c.doInit |
+| TableItemSelectedEvent | [TableItemSelectedEvent](https://github.com/revaturelabs/ProjectForce/wiki/TableItemSelectedEvent.evt) | c.handleItemSelectedEvent |
+| saveInlineEdits | [SaveInlineEditsEvent](https://github.com/revaturelabs/ProjectForce/wiki/SaveInlineEditsEvent.evt) | c.handleSaveInlineEditsEvent |
+
+**Children Components**
+
+* 2x CreateDataTable: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/CreateDataTable) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/CreateDataTable)
 
 **Server-Side Controller**
 
-[ChartCalculationController](https://github.com/revaturelabs/ProjectForce/blob/newDev/ProjectForce/force-app/main/default/classes/ChartCalculationController.cls)
+[TableApexController](https://github.com/revaturelabs/ProjectForce/blob/newDev/ProjectForce/force-app/main/default/classes/TableApexController.cls)
