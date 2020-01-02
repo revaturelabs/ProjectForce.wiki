@@ -34,5 +34,4 @@ Data Factory allows a user to easily create and delete test data, as well as mas
 
 ## Daily Stand Ups Iteration One
 Tracks the progress of the batch working on ProjectForce during its first iteration of development.<br/>
-[Daily Stand Ups Iteration One](https://github.com/revaturelabs/ProjectForce/wiki/Daily-Standups) <br/>
 [First Iteration Retrospective](https://github.com/revaturelabs/ProjectForce/wiki/Retrospect)
