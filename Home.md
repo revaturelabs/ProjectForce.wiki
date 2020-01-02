@@ -14,6 +14,6 @@ Modal component allows a user to make adjustments to existing records in the dat
 Data Factory allows a user to easily create and delete test data, as well as mass delete existing test records.  The method createTestData can be called to create data and deleteTestData can be used to remove all existing data.  The data factory can also be used in unit testing to create test data.<br/>
 [Data Factory](https://github.com/revaturelabs/ProjectForce/wiki/DataFactory) <br/>
 
-## Daily Stand Ups Iteration One
-Tracks the progress of the batch working on ProjectForce during its first iteration of development.<br/>
+## Retrospective Iteration One
+Retrospective of the batch working on ProjectForce during its first iteration of development.<br/>
 [First Iteration Retrospective](https://github.com/revaturelabs/ProjectForce/wiki/Retrospect)
