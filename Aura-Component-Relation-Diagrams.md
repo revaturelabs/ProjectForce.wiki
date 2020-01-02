@@ -4,7 +4,7 @@ The top-level Aura components are newD3Comp and BacklogTab.
 
 **newD3Comp**
 
-[[https://github.com/revaturelabs/ProjectForce/blob/images/img/newD3Comp.jpg|alt=newD3Comp]]
+[[https://github.com/revaturelabs/ProjectForce/blob/images/img/newD3Comp.jpg|alt=newD3Comp]]<br/><br/><br/>
 
 **BacklogTab**
 
