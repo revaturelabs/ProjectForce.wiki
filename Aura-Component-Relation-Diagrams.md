@@ -2,6 +2,6 @@ This page contains relational diagrams detailing the top-level Aura components, 
 
 The top-level Aura components are newD3Comp and BacklogTab.
 
-[[https://github.com/revaturelabs/ProjectForce/images/img/newD3Comp.jpg|alt=newD3Comp]]
+[[https://github.com/revaturelabs/ProjectForce/blob/images/img/newD3Comp.jpg|alt=newD3Comp]]
 
-[[https://github.com/revaturelabs/ProjectForce/images/img/BacklogTab.jpg|alt=newD3Comp]]
+[[https://github.com/revaturelabs/ProjectForce/blob/images/img/BacklogTab.jpg|alt=BacklogTab]]
