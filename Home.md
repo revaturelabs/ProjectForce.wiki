@@ -1,22 +1,4 @@
 # ProjectForce Wiki <br/>
-## Overview 
-For component based package installation use the following instructions<br/>
-Steps to install the packages: 
-1. Create a fresh dev hub.
-2. Overwrite the package.xml
-3. Install PFBaseObject Package
-4. Install PFModalComponent Package
-5. Install PFChartCalculation Package
-6. Install PFChartComponent Package
-7. Run the testDataFactory class in PFModalComponent Package to create test records
-
-Steps to install the package with full application:
-1. Create a new ORG.
-2. Clone [Full Package](https://github.com/revaturelabs/ProjectForce/tree/Pushes-Everything)
-3. Create a new unlocked package.
-4. Install package to new ORG.
-5. Make a new tab with the newD3comp component
-6. Make a new custom app and add the newD3comp tap to the app.
 
 ## Chart Component
 Chart component displays the gantt chart with records from the database. Contains information like batch, project name, project trainer, start date. Let the user filter, sort or change the color of the gant chart. <br/>
