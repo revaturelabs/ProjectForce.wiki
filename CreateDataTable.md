@@ -11,6 +11,7 @@ This component manages a single table; tailored to the callers needs.
 | queryObject | String ||
 | tableHeader | String ||
 | queryFields | String[] | ['Id', 'Name'] |
+| height | String | 300
 
 **Event Handler**
 
