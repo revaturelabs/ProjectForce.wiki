@@ -18,4 +18,4 @@ This component displays various metrics on the status of projects.
 
 **Server-Side Controller**
 
-[ChartCalculationController](https://github.com/revaturelabs/ProjectForce/blob/newDev/ProjectForce/force-app/main/default/classes/ChartCalculationController.cls)
+[ChartCalculationController](https://github.com/revaturelabs/ProjectForce/wiki/Chart-Calculation-Controller)
