@@ -7,4 +7,4 @@ This COMPONENT event is fired when a Batch/Project is selected from their respec
 | name    | type   | description | default |
 |---------|--------|-------------|---------|
 | tableObject | String |||
-| selectRows | List |||
+| selectedRows | List |||
