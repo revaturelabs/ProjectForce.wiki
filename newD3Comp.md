@@ -38,6 +38,6 @@ This component serves as a container for the Task List and Kanban Backlog views.
 **Children Components**
 
 * modal: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/modal) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/modal)
-* BatchInformationEvent: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BatchAndProjectTables) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/BatchAndProjectTables)
+* BatchAndProjectTables: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BatchAndProjectTables) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/BatchAndProjectTables)
 * canvas: [Source](https://www.w3schools.com/graphics/canvas_intro.asp)
 * ChartCalculation: [Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/ChartCalculation) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/ChartCalculation)
