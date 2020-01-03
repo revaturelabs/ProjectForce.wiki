@@ -10,7 +10,6 @@ This component manages a single table; tailored to the callers needs.
 | columns | List ||
 | queryObject | String ||
 | tableHeader | String ||
-| tableHeader | String ||
 | queryFields | String[] | ['Id', 'Name'] |
 
 **Event Handler**
