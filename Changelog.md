@@ -14,8 +14,6 @@ Changed TestDataFactory's name to just DataFactory and updated references to the
 
 Jonathan:
 
-Removed unused/testing files: Custompackage.xml, NewKanbanCardModal, Test
-
-Prettied up table names
-
+Removed unused/testing files: Custompackage.xml, NewKanbanCardModal, Test  
+Prettied up table names  
 Made current projects selected by default when loading the page
