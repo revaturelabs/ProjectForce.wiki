@@ -11,3 +11,11 @@ Brady:
 Changed TestDataFactory's name to just DataFactory and updated references to the class in other Apex code. Removed "custompackage.xml".  Adjusted metadata based on what I was retrieving from my org--mostly whitespace changes.
 
 **3 January 2020**
+
+Jonathan:
+
+Removed unused/testing files: Custompackage.xml, NewKanbanCardModal, Test
+
+Prettied up table names
+
+Made current projects selected by default when loading the page
