@@ -17,3 +17,11 @@ Jonathan:
 Removed unused/testing files: Custompackage.xml, NewKanbanCardModal, Test  
 Prettied up table names  
 Made current projects selected by default when loading the page
+
+Brady:
+
+Updated TestDataFactory with better and more readable code.  It stores all its new records as static members, so calling Delete only deletes the records it created.
+
+Removed useless files as specified in the Asana backlog.  Modified KanbanModal test to improve coverage.
+
+**6 January 2020**
