@@ -17,3 +17,6 @@ Data Factory allows a user to easily create and delete test data, as well as mas
 ## Retrospective Iteration One
 Retrospective of the batch working on ProjectForce during its first iteration of development.<br/>
 [First Iteration Retrospective](https://github.com/revaturelabs/ProjectForce/wiki/Retrospect)
+
+##
+[Sprint Three Daily Standups](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Daily-Standups)
