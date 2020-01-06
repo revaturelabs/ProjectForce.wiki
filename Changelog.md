@@ -25,3 +25,10 @@ Updated TestDataFactory with better and more readable code.  It stores all its n
 Removed useless files as specified in the Asana backlog.  Modified KanbanModal test to improve coverage.
 
 **6 January 2020**
+
+Keaton:
+
+Updated BatchAndProjectTablesHelper.js in function "getUpdatedData" in which input validation is checked for
+color hexadecimal values; if the user updates the Color field with an incorrect value, (possibly a malicious CSS injection), the color value will automatically be set to the hexadecimal value for black, #FFFFFF.
+
+Removed useless files as specified in the Asana backlog, as instructed to do so by Ben.
