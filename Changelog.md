@@ -33,6 +33,12 @@ color hexadecimal values; if the user updates the Color field with an incorrect 
 
 Removed useless files as specified in the Asana backlog, as instructed to do so by Ben.
 
+**7 January 2020**
+
+Bailey: 
+
+Updated Apex-Unit-Tests branch. Updated test classes, ModelControllerTest, TableControllerTest, and KanbanProjectTest.
+
 **8 January 2020**
 
 Ben:
