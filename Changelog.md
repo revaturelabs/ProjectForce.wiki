@@ -1,10 +1,9 @@
 Members document changes and additions here.  Be sure to include time, name, name of the branch and a useful description.
 
 **2 January 2020**
+Ben:
 
 Changed ProjectStartDate__c field on Training__c object from a formula to a date type. Added a process to set a default date of three weeks from the end of training. Added End_Date__c field to Training__c.
-
-Currently in branch admin-addons as of 2 January.
 
 Brady:
 
@@ -32,3 +31,9 @@ Updated BatchAndProjectTablesHelper.js in function "getUpdatedData" in which inp
 color hexadecimal values; if the user updates the Color field with an incorrect value, (possibly a malicious CSS injection), the color value will automatically be set to the hexadecimal value for black, #FFFFFF.
 
 Removed useless files as specified in the Asana backlog, as instructed to do so by Ben.
+
+**8 January 2020**
+
+Ben:
+
+Added a Review_Completed__c checkbox field to the Training__c object. Added a Location__c field to the Training__c object; it's a formula field that displays the City__c field of the Location__c object that is related to the Room__c object which is itself related to the Training__c object through a lookup relationship. Edited Training__c page layout to display new fields.
