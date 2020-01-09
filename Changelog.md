@@ -44,3 +44,7 @@ Updated Apex-Unit-Tests branch. Updated test classes, ModelControllerTest, Table
 Ben:
 
 Added a Review_Completed__c checkbox field to the Training__c object. Added a Location__c field to the Training__c object; it's a formula field that displays the City__c field of the Location__c object that is related to the Room__c object which is itself related to the Training__c object through a lookup relationship. Edited Training__c page layout to display new fields.
+
+Brady:
+
+Updated several test classes including KanbanProjectTest to bump coverage up to 90%.
