@@ -4,3 +4,4 @@ This page contains links to all the daily standups done during sprint three.
 * [6 January](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Standup-6-January)
 * [7 January](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Standup-7-January)
 * [8 January](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Standup-8-January)
+* [9 January](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Standup-9-January)
