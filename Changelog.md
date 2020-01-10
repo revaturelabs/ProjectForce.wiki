@@ -48,3 +48,9 @@ Added a Review_Completed__c checkbox field to the Training__c object. Added a Lo
 Brady:
 
 Updated several test classes including KanbanProjectTest to bump coverage up to 90%.
+
+**9 January 2020**
+
+Brady:
+
+Worked with Ben to clean up the D3 Javascript a little, focusing on the helper.js.  Changes included reformatting a switch statement to a call that depends on accessing a field as a string index, and removing numerous array variables that seemed to just be buckets for other variables with no other functionality.
