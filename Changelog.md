@@ -54,3 +54,9 @@ Updated several test classes including KanbanProjectTest to bump coverage up to 
 Brady:
 
 Worked with Ben to clean up the D3 Javascript a little, focusing on the helper.js.  Changes included reformatting a switch statement to a call that depends on accessing a field as a string index, and removing numerous array variables that seemed to just be buckets for other variables with no other functionality.
+
+**10 January 2020**
+
+Bailey:
+
+Updated functionality to add new columns, delete columns, and order the columns of a project to the dynamic-columns branch. You select the spot of the order when when you create a column. Added a picklist field on KanbanColumn called Order__c to keep track of the order of columns for each Project. The picklist options are 1-10 so theres a max of 10 columns per project right now.
