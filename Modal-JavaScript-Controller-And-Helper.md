@@ -70,15 +70,20 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * Sets the default values for the batch drop down.
   * Get/Select user selected batch (Training__c) record from aura page.
   * calls the getBatch method in the Apex controller, one parameter is passed, `"{trainingID: String(params.trainingID)}"`.
-  * getTrack returns a list of track objects.
+  * getBatchById returns a batch record in Training__c based on ID.
 
 * **listOfTrackProject**
   * Sets the default values for the list of Project Tracks.
+  * calls the getProject method in the Apex controller, two parameters are passed, `"{"trackName": params.paramTrack, "startDateName": params.paramProjectDate}"`.
+  * listOfTrackProject returns a list of Project__c records.
 
-* **save**
+* **saveModal**
   * Handles the `onclick` event for the modal save button.
   * passes parameters to the `Save` method in the Apex controller.
-  * Calls the a JavaScript function for a toast message if the save is successful.
+  * Gets the IDs of the records in Project__c and Training__c that the user needs to update.
+  * Gets the values of the checkboxes "Completed" and "Reviewed" to 'Checked' or 'Unchecked through JS variables, callbacks, and four Aura Attributes; these values come from the user clicks.
+  * If the Save is successful, the current values of the Checkboxes will be updated to the appropriate fields in the Project__c and Training__c objects.
+  * Calls a JavaScript function for a toast message if the save is successful, saveModal returns a Boolean value, TRUE for successful, FALSE otherwise.
 
 * **hideModal**
   * Hides the modal by adding the hideModal CSS to the section tag.
