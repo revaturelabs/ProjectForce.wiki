@@ -95,3 +95,9 @@ Return: list of **Room__c** sObjects<br/>
 Signature: Id `trainingId`, string `newTrainerName`, string `newProjectName`, string `newRoomName`, string `newTrackName`, date `newStartDate`<br/>
 Return: null<br/>
 <br/>
+
+#### name: `updateCheckBoxStatusRecord()` <br/> ####
+Signature: Project__c `projectStatusToUpdate`, Training__c `reviewStatusToUpdate` <br/>
+UPDATE: projectStatusToUpdate;
+UPDATE: reviewStatusToUpdate;
+<br/>
