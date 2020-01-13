@@ -57,6 +57,16 @@ Worked with Ben to clean up the D3 Javascript a little, focusing on the helper.j
 
 **10 January 2020**
 
+Ben:
+
+Reincorporated markup from first sprint for sorting/filtering functionality on Chart on project.
+
 Bailey:
 
 Updated functionality to add new columns, delete columns, and order the columns of a project to the dynamic-columns branch. You select the spot of the order when when you create a column. Added a picklist field on KanbanColumn called Order__c to keep track of the order of columns for each Project. The picklist options are 1-10 so theres a max of 10 columns per project right now.
+
+**12 January 2020**
+
+Ben:
+
+Added functionality to Sort By drop down in newD3Comp to allow the user to change the field that determine how the bars are colored. This involved extending the function runSort in newD3CompController and the function setInitFilterValues in newD3CompHelper. setInitFilterValues sets the aura list attributes that contain all the unique values for a field. Originally, setInitFilterValues populated sets from the field values of the list of all projects, then assigned the values in those sets to lists to be able to assign them to the aura list attributes. To reduce code, it now populates lists from the field values of the list of all projects with all unique values. It also used to JSON.stringify the field values before populating the sets, but this put "double" "quotes" "around" "everything" and annoyed me, so it now just directly assigns the field value.
