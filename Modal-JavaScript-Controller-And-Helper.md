@@ -9,6 +9,7 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * This function initializes all the drop downs with default values.
   * Calls the helper functions (location, track, date, room, trainer, project).
   * can be called using the `<aura:method>` from another component.
+  * Shows the modal by calling: showModal, batchByid, and listOfTrackProject functions in the helper.
 
 * **getFilter**
   * Handles the `onchange` event for the modal component.
@@ -22,9 +23,6 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 
 * **hideModal**
   * Hides the modal by calling the hideModal function in the helper.
-
-* **showModal**
-  * Shows the modal by calling: showModal, batchByid, and listOfTrackProject functions in the helper.
 
 * **openDiv**
   * Uses the classic getElementById JS function that grabs the HTML ID tag; this ID is used to place the location of div tag blocks, these blocks are used to format the positioning of different things displayed.
