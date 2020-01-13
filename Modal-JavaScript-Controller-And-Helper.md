@@ -1,6 +1,6 @@
 # Description
 
-The JavaScript controller handles the Events and calls the functions in JavaScript helper to perform the logic.
+The JavaScript controller handles the Events and calls the functions in JavaScript helper to perform the logic.  The JavaScript Controller and Helper files are within the Aura Component Bundle of the Modal Aura Component.
 
 # JavaScript Controller Functions:
 
