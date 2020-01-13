@@ -39,7 +39,7 @@ Provide necessary methods for filtering and returning queried results as a sObje
 + added "getTrack()" method to return a list of Tracks
 
 1/12/2020
-+ added "updateCheckBoxStatusRecord(Project__c projectStatusToUpdate, Training__c reviewStatusToUpdate)" method to call two DML UPDATEs, that update the `ProjectComplete__c` checkbox fields and `Review_Completed__c` to 'Checked' or 'Unchecked'.
++ added "updateCheckBoxStatusRecord(Project__c projectStatusToUpdate, Training__c reviewStatusToUpdate)" method to call two DML UPDATEs, that update the `ProjectComplete__c` checkbox field and `Review_Completed__c` field to 'Checked' or 'Unchecked'.
 
 ## References:<br/>
 #### name: `getLocation()` <br/> ####
