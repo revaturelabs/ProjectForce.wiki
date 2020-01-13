@@ -73,7 +73,7 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * getTrack returns a list of track objects.
 
 * **listOfTrackProject**
-  *Sets the default values for the list of Project Tracks.
+  * Sets the default values for the list of Project Tracks.
 
 * **save**
   * Handles the `onclick` event for the modal save button.
