@@ -3,6 +3,9 @@ Provide necessary methods for filtering and returning queried results as a sObje
 
 
 ## Updates:<br/>
+1/12/2020
++ added "updateCheckBoxStatusRecord(Project__c projectStatusToUpdate, Training__c reviewStatusToUpdate)" method to call two DML UPDATEs, that update the `ProjectComplete__c` checkbox field and `Review_Completed__c` field to 'Checked' or 'Unchecked'.
+
 10/4/19<br/>
 + Modified the signature of two methods to getLocation(string trainingID) and getTrack(string trainingID)
 + Removed no signature methods getLocation() and getTrack()
@@ -37,9 +40,6 @@ Provide necessary methods for filtering and returning queried results as a sObje
 + added "getLocation()" method to return a List of Locations 
 + added "getTrainer(String locationName)" method to return a list of trainers based on location selected
 + added "getTrack()" method to return a list of Tracks
-
-1/12/2020
-+ added "updateCheckBoxStatusRecord(Project__c projectStatusToUpdate, Training__c reviewStatusToUpdate)" method to call two DML UPDATEs, that update the `ProjectComplete__c` checkbox field and `Review_Completed__c` field to 'Checked' or 'Unchecked'.
 
 ## References:<br/>
 #### name: `getLocation()` <br/> ####
