@@ -38,7 +38,8 @@ Provide necessary methods for filtering and returning queried results as a sObje
 + added "getTrainer(String locationName)" method to return a list of trainers based on location selected
 + added "getTrack()" method to return a list of Tracks
 
-
+1/12/2020
++ added "updateCheckBoxStatusRecord(Project__c projectStatusToUpdate, Training__c reviewStatusToUpdate)" method to call two DML UPDATEs, that update the `ProjectComplete__c` checkbox fields and `Review_Completed__c` to 'Checked' or 'Unchecked'.
 
 ## References:<br/>
 #### name: `getLocation()` <br/> ####
