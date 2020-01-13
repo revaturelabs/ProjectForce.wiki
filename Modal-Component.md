@@ -118,5 +118,7 @@ Here is the link to the Aura source [Modal Component](https://github.com/revatur
 |---------------------|-------------|-------------|
 |updateReview         |Boolean      |Holds checkbox value from user click|
 |trainingStatus       |Training__c  |When updateReview is 'TRUE' this attribute updates the value of Review_Completed__c to 'Checked' on selected record|
+|updateProjectComplete|Boolean      |Holds checkbox value from user click|
+|projectStatus        |Project__c   |When updateProjectComplete is 'TRUE' this attribute updates the value of ProjectComplete__c to 'Checked' on selected record
 
 --------------------------------------------------------------------------------------------------------------------------
