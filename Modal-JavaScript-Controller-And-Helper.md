@@ -72,6 +72,9 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * calls the getBatch method in the Apex controller, one parameter is passed, `"{trainingID: String(params.trainingID)}"`.
   * getTrack returns a list of track objects.
 
+* **listOfTrackProject**
+  *Sets the default values for the list of Project Tracks.
+
 * **save**
   * Handles the `onclick` event for the modal save button.
   * passes parameters to the `Save` method in the Apex controller.
