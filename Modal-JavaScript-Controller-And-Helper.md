@@ -80,8 +80,10 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 * **saveModal**
   * Handles the `onclick` event for the modal save button.
   * passes parameters to the `Save` method in the Apex controller.
+  * passes parameters to the `updateCheckBoxStatusRecord` method in the Apex controller.
+  * Utilizes the `getProject` and `getBatch` methods in the Apex controller in order to access the IDs of the records in Project__c and Training__c that the User has selected from the Aura Page in the Modal.
   * Gets the IDs of the records in Project__c and Training__c that the user needs to update.
-  * Gets the values of the checkboxes "Completed" and "Reviewed" to 'Checked' or 'Unchecked through JS variables, callbacks, and four Aura Attributes; these values come from the user clicks.
+  * Gets the values of the checkboxes "Completed" and "Reviewed" to 'Checked' or 'Unchecked' through JS variables, callbacks, and four Aura Attributes; these values come from the user clicks.
   * If the Save is successful, the current values of the Checkboxes will be updated to the appropriate fields in the Project__c and Training__c objects.
   * Calls a JavaScript function for a toast message if the save is successful, saveModal returns a Boolean value, TRUE for successful, FALSE otherwise.
 
