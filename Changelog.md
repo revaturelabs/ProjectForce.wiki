@@ -70,3 +70,9 @@ Updated functionality to add new columns, delete columns, and order the columns 
 Ben:
 
 Added functionality to Sort By drop down in newD3Comp to allow the user to change the field that determine how the bars are colored. This involved extending the function runSort in newD3CompController and the function setInitFilterValues in newD3CompHelper. setInitFilterValues sets the aura list attributes that contain all the unique values for a field. Originally, setInitFilterValues populated sets from the field values of the list of all projects, then assigned the values in those sets to lists to be able to assign them to the aura list attributes. To reduce code, it now populates lists from the field values of the list of all projects with all unique values. It also used to JSON.stringify the field values before populating the sets, but this put "double" "quotes" "around" "everything" and annoyed me, so it now just directly assigns the field value.
+
+**13 January 2020**
+
+Ben: 
+
+Reworked convertDate function in newD3CompHelper. They weren't really leveraging built-in JavaScript date functionality and it made the function over 200 lines long; the function is now about 20 lines long and produces the same end result.
