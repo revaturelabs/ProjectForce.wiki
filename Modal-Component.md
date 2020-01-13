@@ -111,9 +111,7 @@ Here is the link to the Aura source [Modal Component](https://github.com/revatur
       * Used to close the modal.
       * `class="slds-button slds-button_neutral"`
         * Used to style the cancel button.
-    * **"Reviewed/Not-Reviewed Toggle Checkbox"**
-------------------------------------------------------------------------------------------------------------------------
-      **"Completed/Not-Completed Toggle Checkbox"**
+    * **"Reviewed/Not-Reviewed Toggle Checkbox" and "Completed/Not-Completed Toggle Checkbox"**
       * Attributes
 
 | Name                | Type        | Description |
