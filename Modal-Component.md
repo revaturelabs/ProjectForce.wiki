@@ -107,6 +107,10 @@ Here is the link to the Aura source [Modal Component](https://github.com/revatur
       * Used to save the input that is selected.
       * `class="slds-button slds-button_brand"`
         * Used to style the save button.
+    * **Cancel**
+      * Used to close the modal.
+      * `class="slds-button slds-button_neutral"`
+        * Used to style the cancel button.
     * **"Reviewed/Not-Reviewed Toggle Checkbox"**
       * Attributes
 
@@ -116,8 +120,3 @@ Here is the link to the Aura source [Modal Component](https://github.com/revatur
 |trainingStatus       |Training__c  |When updateReview is 'TRUE' this attribute updates the value of Review_Completed__c to 'Checked' on selected record|
 
 --------------------------------------------------------------------------------------------------------------------------
-
-    * **Cancel**
-      * Used to close the modal.
-      * `class="slds-button slds-button_neutral"`
-        * Used to style the cancel button.
