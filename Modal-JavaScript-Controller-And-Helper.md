@@ -93,3 +93,9 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 
 * **showModal**
   * Makes the modal visible by adding the backdrop and removing the hideModal CSS.
+
+* **successToast**
+  * Displays a toast message notifying the User that the Save was successful. (NOTE: this toast message is necessary for debugging the Save button functionality and user input validation).
+
+* **failToast**
+  * Displays a toast message notifying the User that the Save failed. (NOTE: this is also necessary for proper debugging and user input validation).
