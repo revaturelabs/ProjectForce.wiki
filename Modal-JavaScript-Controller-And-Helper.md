@@ -35,21 +35,24 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
   * calls the getTrainer method in the Apex controller using location, Track and start date as parameters.
   * getTrainer returns a list of trainer objects.
 
-* **location**
+* **locationByID**
   * Sets the default values for the location drop down.
   * Sets the default value of selected location to the first value in the list.
+  * Get/Select user selected location record from aura page.
   * calls the getLocation method in the Apex controller, no parameters are passed.
   * getLocation returns a list of location objects.
 
-* **track**
+* **trackByID**
   * Sets the default values for the track drop down.
   * Sets the default value of selected track to the first value in the list.
+  * Get/Select user selected track record from aura page.
   * calls the getTrack method in the Apex controller, no parameters are passed.
   * getTrack returns a list of track objects.
 
 * **room**
   * Sets the default values for the room drop down.
   * Sets the default value of selected room to the first value in the list.
+  * Get/Select user selected Room__c record from aura page.
   * calls the getRoom method in the Apex controller using location and start date as parameters.
   * getRoom returns a list of room objects.
 
@@ -62,6 +65,12 @@ The JavaScript controller handles the Events and calls the functions in JavaScri
 * **date**
   * Sets the default value for start date to today's date if the value is null.
   * Instantiates a new date object and sets the date for today.
+
+* **batchById**
+  * Sets the default values for the batch drop down.
+  * Get/Select user selected batch (Training__c) record from aura page.
+  * calls the getBatch method in the Apex controller, one parameter is passed, `"{trainingID: String(params.trainingID)}"`.
+  * getTrack returns a list of track objects.
 
 * **save**
   * Handles the `onclick` event for the modal save button.
