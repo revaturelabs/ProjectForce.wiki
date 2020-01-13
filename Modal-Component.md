@@ -1,5 +1,7 @@
 # Modal Description
 Modal component allows a user to make adjustments to existing records in the database using filters and make selections using a drop down list. The modal can be made visible by calling the **showModal** function. Modal accepts parameters that are used to set default values.
+Here is the link to the Modal Component:
+https://https://github.com/revaturelabs/ProjectForce/tree/master/PFModalComponent/main/default/aura/modal
 
 # Modal Drop Downs
 **Filters**:
