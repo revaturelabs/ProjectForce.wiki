@@ -114,7 +114,8 @@ Here is the link to the Aura source [Modal Component](https://github.com/revatur
 |---------------------|-------------|-------------|
 |updateReview         |Boolean      |Holds checkbox value from user click|
 |trainingStatus       |Training__c  |When updateReview is 'TRUE' this attribute updates the value of Review_Completed__c to 'Checked' on selected record|
-|---------------------|-------------|-------------|
+
+--------------------------------------------------------------------------------------------------------------------------
 
     * **Cancel**
       * Used to close the modal.
