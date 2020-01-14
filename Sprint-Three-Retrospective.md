@@ -1,4 +1,4 @@
-**What Went Well**
+## What Went Well
 
 * Test coverage valid for deployment (with room to spare)
 
@@ -14,9 +14,9 @@
 
 * team members accomplishing their individual tasks
 
-* smooth delegation of tasks
+* smooth delegation of tasks <br/><br/><br/><br/>
 
-**What Could Be Improved**
+## What Could Be Improved
 
 * merge development into individual feature branches more frequently so that feature branches don’t stagnate and everyone working on new features has the most up to date code
 
