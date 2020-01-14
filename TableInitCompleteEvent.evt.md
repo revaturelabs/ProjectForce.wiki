@@ -1,4 +1,4 @@
-This **application ** type event fires after callbacks to the server are complete and the table or chart firing the event have been populated with data. 
+This **application ** type event fires after callbacks to the server are complete and the table or chart firing the event have finished populating any data.
 
 **Attributes**
 
