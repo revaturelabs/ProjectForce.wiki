@@ -20,4 +20,5 @@ Retrospective of the batch working on ProjectForce during its first iteration of
 
 ## Sprint Three
 [Sprint Three Daily Standups](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Daily-Standups)
+
 [Sprint Three Retrospective](https://github.com/revaturelabs/ProjectForce/wiki/Sprint-Three-Retrospective)
