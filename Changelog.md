@@ -80,3 +80,7 @@ Reworked convertDate function in newD3CompHelper. They weren't really leveraging
 Changed the nomenclature of the lists holding Training__c objects in newD3Comp. They used to be tempList and qTraining and the references were unclear. There are now three lists, allTrainings, selectedTrainings, and filteredTrainings. When the component is instantiated, allTrainings is populated with the results of the getTrainings function in GantController, which returns all Training__c records that the user has access to. Whenever a user selects trainings in the BatchAndProjectTables component, selectedTrainings and filteredTrainings are then populated with the selected trainings. filteredTrainings will be used to store the results of filters applied to selectedTrainings. Whenever a new set of filters is applied, selectedTrainings will be referenced to get a clean slate of all the unfiltered, but currently selected trainings to apply filters to.
 
 I'm not quite sure if allTrainings is even necessary, but that's something for a future sprint to decide.
+
+Brady:
+
+Tested and approved various changes from the past few days.  Expanded Data Factory with new Kanban Column object and new required fields.
