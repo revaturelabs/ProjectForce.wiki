@@ -83,4 +83,4 @@ I'm not quite sure if allTrainings is even necessary, but that's something for a
 
 Brady:
 
-Tested and approved various changes from the past few days.  Expanded Data Factory with new Kanban Column object and new required fields.
+Tested and approved various changes from the past few days.  Expanded Data Factory with new Kanban Column object and new required fields.  Removed old validation rules since we figured out how to get required fields to deploy.
