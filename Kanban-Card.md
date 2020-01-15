@@ -9,7 +9,7 @@ This component is in charge of managing an individual card, or Task, on the Kanb
 **Attributes**
 
 | name    | type   | description | required
-|---------|--------|----------|
+|---------|--------|----------|----------|
 | backlog | Backlog__c |  | true |
 | backlogId | String | Backlog Id ||
 | Story | String | Content of the Backlog(card) |||
