@@ -64,7 +64,11 @@ Retrospective of the batch working on ProjectForce during its first iteration of
 ## Miscellaneous
 
 [Change Log](https://github.com/revaturelabs/ProjectForce/wiki/Change-Log)
+
 [Data Factory](https://github.com/revaturelabs/ProjectForce/wiki/Data-Factory)
+
 [Deprecated](https://github.com/revaturelabs/ProjectForce/wiki/Deprecated)
+
 [Static Resources](https://github.com/revaturelabs/ProjectForce/wiki/Static-Resources)
+
 [Test Classes](https://github.com/revaturelabs/ProjectForce/wiki/Test-Classes)
