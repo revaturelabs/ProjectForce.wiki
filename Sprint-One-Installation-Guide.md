@@ -1,3 +1,5 @@
+## DEPRECATED
+
 For component based package installation use the following instructions
 Steps to install the packages:
 
