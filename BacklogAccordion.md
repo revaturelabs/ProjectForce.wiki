@@ -12,7 +12,7 @@ This component is in charge of managing the Task List for the Backlog.
 
 | name    | type   | description | default |
 |---------|--------|-------------|---------|
-| record | List | | [] |
+| records | List | | [] |
 | recordsBackup | List | | [] |
 | categories | String[] | | ['To Do', 'Doing', 'Done'] |
 | project | String |||
