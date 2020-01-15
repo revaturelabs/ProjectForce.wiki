@@ -1,6 +1,6 @@
 This page contains links to deprecated wiki pages/source code.
 
-* KanbanCardLabel ([(Source Code)](https://github.com/revaturelabs/ProjectForce/tree/Testing/force-app/main/default/aura/KanbanCardLabel) | [(Wiki)]https://github.com/revaturelabs/ProjectForce/wiki/KanbanCardLabel)
+* KanbanCardLabel ([(Source Code)](https://github.com/revaturelabs/ProjectForce/tree/Testing/force-app/main/default/aura/KanbanCardLabel) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/KanbanCardLabel))
 
 * ModalCompletedEvent [(Source Code)](https://github.com/revaturelabs/ProjectForce/tree/Testing/force-app/main/default/aura/ModalCompletedEvent)
 
