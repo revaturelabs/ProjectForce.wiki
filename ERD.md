@@ -1,6 +1,4 @@
-![](https://github.com/revaturelabs/ProjectForce/blob/Jabed/ProjectForceERD.PNG)
-![](https://github.com/revaturelabs/ProjectForce/blob/Jabed/Capture.PNG)
-Picture: https://github.com/revaturelabs/ProjectForce/blob/images/img/ProjectForceSprintThreeERD.PNG
+Picture of Updated ERD: https://github.com/revaturelabs/ProjectForce/blob/images/img/ProjectForceSprintThreeERD.PNG
 
 ***
 
