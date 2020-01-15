@@ -22,6 +22,6 @@ name:getOverlappedProject() <br/>
 signature: none <br/>
 return: number of overlaps for projects (multiple overlapping projects counts as 1 overlap <br/>
 
-name:getNumProject() <br/>
+name:getNumProjects() <br/>
 signature: none <br/>
 return: number of projects currently active<br/>
