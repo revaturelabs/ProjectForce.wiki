@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/CreateDataTable)
+[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/CreateDataTable)
 
 This component manages a single table; tailored to the callers needs.
 
@@ -23,8 +23,8 @@ This component manages a single table; tailored to the callers needs.
 
 | name | type |
 |------|-------|
-| [TableItemSelectedEvent](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/TableItemSelectedEvent) | TableItemSelectedEvent |
-| [saveInlineEdits](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/SaveInlineEditsEvent) | SaveInlineEditsEvent |
+| [TableItemSelectedEvent](https://github.com/revaturelabs/ProjectForce/wiki/TableItemSelectedEvent.evt) | TableItemSelectedEvent |
+| [SaveInlineEditsEvent](https://github.com/revaturelabs/ProjectForce/wiki/SaveInlineEditsEvent.evt) | SaveInlineEditsEvent |
 
 
 **Server-Side Controller**
