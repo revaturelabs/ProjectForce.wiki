@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/KanbanCard)
+[Source Code](https://github.com/revaturelabs/ProjectForce/tree/Testing/force-app/main/default/aura/KanbanCard)
 
 This component is in charge of managing an individual card, or Task, on the Kanban board.
 
