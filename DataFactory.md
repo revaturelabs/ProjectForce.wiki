@@ -1,4 +1,4 @@
-# TestDataFactory Class <br/><br/>
+# DataFactory Class <br/><br/>
 
 ## Description <br/>   
    Run the method createTestData(integer numOfRecords) to generate data in the org.
