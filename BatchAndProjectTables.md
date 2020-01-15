@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BatchAndProjectTables)
+[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/BatchAndProjectTables/BatchAndProjectTables.cmp)
 
 This component serves as a container for the Batch and Project tables.
 
@@ -9,6 +9,7 @@ This component serves as a container for the Batch and Project tables.
 | tableHeight | String | 300 |
 | selectedBatchIds | List ||
 | color | String | C307C3 |
+| tableReadyStatus | Integer | 0 ||
 
 **Event Handler**
 
@@ -16,6 +17,7 @@ This component serves as a container for the Batch and Project tables.
 |------|-------|--------|
 | TableItemSelectedEvent | [TableItemSelectedEvent](https://github.com/revaturelabs/ProjectForce/wiki/TableItemSelectedEvent.evt) | c.handleItemSelectedEvent |
 | saveInlineEdits | [SaveInlineEditsEvent](https://github.com/revaturelabs/ProjectForce/wiki/SaveInlineEditsEvent.evt) | c.handleSaveInlineEditsEvent |
+| TableInitCompleteEvent | 
 
 **Children Components**
 
