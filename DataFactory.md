@@ -27,11 +27,8 @@
    		> A total of something like 16.5 tasks per project, with much variance
    		> 8.25*N tasks in total inserted in the org, with much variance
    	
-   Run the method deleteTestData() to delete all records within the org that DataFactory created.
-   any questions, email at ma444699160@gmail.com to Ying Ma
-*/
-<br/><br/>
-Run "deleteTestData()" method to remove generated records.
+   Run the method deleteTestData() to delete all records within the org that DataFactory generated.
+
 <br/><br/>
 ## Updates <br/>
 
@@ -45,6 +42,9 @@ Run "deleteTestData()" method to remove generated records.
 + Removed all Math.random() elements; everything is based on iterated values 0-n, using Math.mod() where applicable
 + Modified the fields we added to reflect new required fields
 + Removed "External" trainer
++ Improved algorithms for project/track, project/trainer, task/column and column/project assignment using maps.
++ Moved code for creating trainers and locations to new private methods outside of createTestData() (note: this isn't necessary)
++ DataFactory does not add new trainers and locations if they've already been initialized (i.e., if they've already been added to the org) (this is also worthy of changing or removing)
 
 10/1/19<br/>
 + DataFactory v1.2
