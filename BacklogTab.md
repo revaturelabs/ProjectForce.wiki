@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/ProjectForce/force-app/main/default/aura/BacklogTab)
+[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/BacklogTab)
 
 This component serves as a container for the Task List and Kanban Backlog views.
 
