@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/SaveInlineEditsEvent)
+[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/SaveInlineEditsEvent)
 
 This COMPONENT event is fired when a column on the Batch/Project tables is changed.
 
