@@ -5,7 +5,6 @@ This component is in charge of managing the Kanban board for the Backlog object.
 **Interfaces**
 
 * [flexipage:availableForAllPageTypes](https://developer.salesforce.com/docs/component-library/bundle/flexipage:availableForAllPageTypes/documentation)
-* [force:hasRecordId](https://developer.salesforce.com/docs/component-library/bundle/force:hasRecordId/documentation)
 * [force:appHostable](https://developer.salesforce.com/docs/component-library/bundle/force:appHostable/documentation)
 * [force:lightningQuickAction](https://developer.salesforce.com/docs/component-library/bundle/force:lightningQuickAction/documentation)
 * [flexipage:availableForRecordHome](https://developer.salesforce.com/docs/component-library/bundle/flexipage:availableForRecordHome/documentation)
