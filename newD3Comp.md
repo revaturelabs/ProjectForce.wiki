@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/newD3Comp)
+[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/newD3Comp/newD3Comp.cmp)
 
 This component serves as a container for the Task List and Kanban Backlog views.
 
@@ -18,15 +18,28 @@ This component serves as a container for the Task List and Kanban Backlog views.
 
 | name    | type   | default |
 |---------|--------|---------|
-| qTraining | List ||
-| tempList | List ||
 | dasChart | Object ||
 | Tracks | Set ||
 | StartDates | List ||
 | Locations | Set ||
 | UserColors | List ||
 | DisplayColors | List ||
-| today | date | "" |
+| allTrainings | List ||
+| filteredTrainings | List ||
+| selectedTrainings | List ||
+| ReviewCompleted | Set ||
+| Projects | Set ||
+| Trainers | Set ||
+| ChartStartFilter | String ||
+| Today | Date ||
+| fieldToSortBy | Set ||
+| trackString | String ||
+| projectString | String ||
+| reviewCompleteString | String ||
+| locationString | String ||
+| trainerString | String ||
+| sortByOptions | String[] ||
+| dateString | String ||
 
 **Event Handler**
 
