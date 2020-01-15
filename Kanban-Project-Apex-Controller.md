@@ -37,3 +37,30 @@ Purpose: Remove a single column from the kanban board <br/>
 Return: void  <br/>
 <br/>
 
+#### name: `addNewBacklog(String columnId, String story)` <br/> ####
+Signature: String `columnId`, String `story` <br/>
+Purpose: Add a card to the column with id passed in. Return a List of Backlog__c objects to refresh the view with all current objects <br/>
+
+Return: List<Backlog__c>. All the cards for the column<br/>
+<br/>
+
+#### name: `removeCard(String cardId)` <br/> ####
+Signature: String `cardId` <br/>
+Purpose: Remove a single card from a column <br/>
+
+Return: void  <br/>
+<br/>
+
+#### name: `updateColumn(String columnId, String title)` <br/> ####
+Signature: String `columnId`, String `title` <br/>
+Purpose: Update a column title from user input <br/>
+
+Return: void <br/>
+<br/>
+
+#### name: `updateCard(String card, String story)` <br/> ####
+Signature: String `card`, String `story` <br/>
+Purpose: update a card story with user provided value <br/>
+
+Return: void  <br/>
+<br/>
