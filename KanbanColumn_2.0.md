@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/KanbanColumn)
+[Source Code](https://github.com/revaturelabs/ProjectForce/tree/Testing/force-app/main/default/aura/KanbanColumn)
 
 This component is in charge of managing an individual column on the Kanban board for the Backlog object. 
 
