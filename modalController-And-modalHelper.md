@@ -1,3 +1,5 @@
+[modalController](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/modal/modalController.js) and [modalHelper](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/modal/modalHelper.js)
+
 # Description
 
 The JavaScript controller handles the Events and calls the functions in JavaScript helper to perform the logic.  The JavaScript Controller and Helper files are within the Aura Component Bundle of the Modal Aura Component.
