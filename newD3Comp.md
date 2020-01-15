@@ -6,7 +6,6 @@ This component serves as a container for the Task List and Kanban Backlog views.
 
 * [force:appHostable](https://developer.salesforce.com/docs/component-library/bundle/force:appHostable/documentation)
 * [flexipage:availableForAllPageTypes](https://developer.salesforce.com/docs/component-library/bundle/flexipage:availableForAllPageTypes/documentation)
-* [force:hasRecordId](https://developer.salesforce.com/docs/component-library/bundle/force:hasRecordId/documentation)
 * [flexipage:availableForRecordHome](https://developer.salesforce.com/docs/component-library/bundle/flexipage:availableForRecordHome/documentation)
 * [forceCommunity:availableForAllPageTypes](https://developer.salesforce.com/docs/component-library/bundle/forceCommunity:availableForAllPageTypes/documentation)
 * [force:lightningQuickActionWithoutHeader](https://developer.salesforce.com/docs/component-library/bundle/force:lightningQuickActionWithoutHeader/documentation)
