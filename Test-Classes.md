@@ -1,11 +1,11 @@
-### 1/15/20
+# 1/15/20
 
-Overall notes:
+## Overall notes:
 * Coverage is currently 88% so the org is deploy-ready
 * All Apex classes have some coverage, except ModalController
 * Best practices (single, bulk, pos, neg, security) are followed except where noted
 
-### Test classes and methods:
+## Test classes and methods:
 
 **ChartCalculationControllerTest**
 * Covers 36 of 37 lines, 97%
