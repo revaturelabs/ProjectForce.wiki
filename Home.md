@@ -2,7 +2,7 @@
 
 ## Chart Component
 The chart component displays a gantt chart with records from the database. Contains information like batch, project name, project trainer, start date. Let the user filter, sort or change the color of the gant chart. <br/>
-[Charts Documentation](https://github.com/revaturelabs/ProjectForce/wiki/Charts--Documentation) <br/>
+[Charts Documentation](https://github.com/revaturelabs/ProjectForce/wiki/Charts-Documentation) <br/>
 
 ## Modal Component
 Modal component allows a user to make adjustments to existing records in the database using filters and make selections using a drop down list. The modal can be made visible by calling the showModal function. Modal accepts parameters that are used to set default values.<br/>
