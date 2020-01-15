@@ -26,3 +26,13 @@ This component is in charge of managing an individual card, or Task, on the Kanb
 **Children Components**
 
 * KanbanCardLabel: [Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/KanbanCardLabel) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/KanbanCardLabel)
+
+**Client-Side Controller**
+
+* doInit - 
+* deleteCard - Takes in the Backlog Id and calls the apex class to delete the card
+* updateStory - Takes in the Backlog Id and the story and calls the apex class to update the story field
+
+**Server-Side Controller**
+
+* [KanbanProjectApexClass](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/classes/KanbanProjectApexClass.cls)
