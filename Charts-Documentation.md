@@ -4,7 +4,7 @@ Gantt chart source code referenced in this document can be found at [codepen](ht
 ##  **Getting Started**
 _Required files:_
  [chart.js](https://github.com/chartjs/Chart.js/releases/download/v2.8.0/Chart.js)<br/>
-* Currently saved as a static resource [here](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/staticresources/ChartJS.js))
+* Currently saved as a static resource [here](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/staticresources/ChartJS.js))
 
       
 
