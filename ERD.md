@@ -1,6 +1,6 @@
 ![](https://github.com/revaturelabs/ProjectForce/blob/Jabed/ProjectForceERD.PNG)
 ![](https://github.com/revaturelabs/ProjectForce/blob/Jabed/Capture.PNG)
-Picture: https://github.com/revaturelabs/ProjectForce/blob/
+Picture: https://github.com/revaturelabs/ProjectForce/blob/images/img/ProjectForceSprintThreeERD.PNG
 Custom Objects and Fields
 
 Location:
