@@ -22,7 +22,7 @@ This component is in charge of managing the Task List for the Backlog.
 
 **Aura Methods**
 
-* refresh - Called from the [BacklogTab](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/BacklogTab) component when the Task view is selected.
+* refresh - Called from the [BacklogTab](https://github.com/revaturelabs/ProjectForce/wiki/BacklogTab) component when the Task view is selected.
 
 
 **Event Handler**
