@@ -1,4 +1,4 @@
-[Source Code](https://github.com/revaturelabs/ProjectForce/commit/5a02e6152c965aa4667c41a16a1ca513f1c5002d#diff-a583b0974d906a0cd3db513b350d248b)
+[Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/BacklogAccordion)
 
 This component is in charge of managing the Task List for the Backlog. 
 
@@ -22,7 +22,7 @@ This component is in charge of managing the Task List for the Backlog.
 
 **Aura Methods**
 
-* refresh - Called from the [BacklogTab](https://github.com/revaturelabs/ProjectForce/tree/newDev/ProjectForce/force-app/main/default/aura/BacklogTab) component when the Task view is selected.
+* refresh - Called from the [BacklogTab](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/BacklogTab) component when the Task view is selected.
 
 
 **Event Handler**
@@ -34,7 +34,8 @@ This component is in charge of managing the Task List for the Backlog.
 
 **Children Components**
 
-* BacklogInline: [Source Code](https://github.com/revaturelabs/ProjectForce/commit/5a02e6152c965aa4667c41a16a1ca513f1c5002d#diff-7de839c967ac40041031b9c8a34877c0) | [Wiki]
+* BacklogInline: [Source Code](https://github.com/revaturelabs/ProjectForce/blob/Testing/force-app/main/default/aura/BacklogInline) | [Wiki](https://github.com/revaturelabs/ProjectForce/wiki/BacklogInline)
+
 **Client-Side Controller**
 
 * doInit - Gets the Tasks from the server and populates the Task List.
@@ -45,4 +46,4 @@ This component is in charge of managing the Task List for the Backlog.
 
 **Server-Side Controller**
 
-* [KanbanProjectApexClass](https://github.com/revaturelabs/ProjectForce/commit/5a02e6152c965aa4667c41a16a1ca513f1c5002d#diff-5b6c1dd6a703ca092e623b05ee4bcc1b)
+* [KanbanProjectApexClass](https://github.com/revaturelabs/ProjectForce/wiki/Kanban-Project-Apex-Controller)
