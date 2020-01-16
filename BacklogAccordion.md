@@ -45,4 +45,4 @@ This component is in charge of managing the Task List for the Backlog.
 
 **Server-Side Controller**
 
-* [KanbanProjectApexClass](https://github.com/revaturelabs/ProjectForce/blob/newDev/ProjectForce/force-app/main/default/classes/KanbanProjectApexClass.cls)
+* [KanbanProjectApexClass](https://github.com/revaturelabs/ProjectForce/commit/5a02e6152c965aa4667c41a16a1ca513f1c5002d#diff-5b6c1dd6a703ca092e623b05ee4bcc1b)
